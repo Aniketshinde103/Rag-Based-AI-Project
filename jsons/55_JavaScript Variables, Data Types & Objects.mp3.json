@@ -1,0 +1,4426 @@
+[
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 0.0,
+    "end": 2.84,
+    "text": " In today's video, we are going to see JavaScript variables."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 2.84,
+    "end": 4.88,
+    "text": " What is the job of variables in JavaScript?"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 4.88,
+    "end": 8.8,
+    "text": " Variables are like a container in which you can store any data."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 8.8,
+    "end": 10.64,
+    "text": " We will see the data types of JavaScript in this video."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 10.64,
+    "end": 14.280000000000001,
+    "text": " And we will see how to use let, var, and const."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 14.280000000000001,
+    "end": 16.68,
+    "text": " After that, we will see the REPL of NodeJS."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 16.68,
+    "end": 18.92,
+    "text": " Which stands for Read, Evaluate, Print, Loop."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 18.92,
+    "end": 24.04,
+    "text": " If you are enjoying it, then like this video and write JavaScript in the comment section."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 24.04,
+    "end": 27.12,
+    "text": " We are going to make a great project in this course."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 27.12,
+    "end": 28.96,
+    "text": " Once we complete the JavaScript."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 28.96,
+    "end": 31.880000000000003,
+    "text": " Let's go to the computer screen. Let's roll the intro."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 31.880000000000003,
+    "end": 40.28,
+    "text": " Intro"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 40.28,
+    "end": 42.0,
+    "text": " So guys, I have come to the computer screen."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 42.0,
+    "end": 45.68,
+    "text": " You guys can grab your copy of the JavaScript."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 45.68,
+    "end": 48.8,
+    "text": " Or you can click on the PDF notes after going to the link given in the description."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 48.8,
+    "end": 50.56,
+    "text": " Then you will get the notes of JavaScript."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 50.56,
+    "end": 52.8,
+    "text": " Absolutely free of cost. I am not charging anything."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 52.8,
+    "end": 55.400000000000006,
+    "text": " And you guys download it."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 55.519999999999996,
+    "end": 59.16,
+    "text": " Because I have told you from the beginning that what is JavaScript."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 59.16,
+    "end": 63.199999999999996,
+    "text": " And following this, I will tell you so much JavaScript in the Sigma Web Development course."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 63.199999999999996,
+    "end": 66.72,
+    "text": " That we met while making big projects in the next videos."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 66.72,
+    "end": 70.08,
+    "text": " And we met while doing such a job that actually happens in the industry."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 70.08,
+    "end": 70.8,
+    "text": " Okay."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 70.8,
+    "end": 75.36,
+    "text": " So here I have told you that programming is the way to teach the computer."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 75.36,
+    "end": 76.4,
+    "text": " What to do?"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 76.4,
+    "end": 78.28,
+    "text": " The computer is a dumb machine."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 78.28,
+    "end": 81.56,
+    "text": " Because you can't tell the computer to do this and that."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 81.56,
+    "end": 83.24,
+    "text": " You have to give it exact instructions."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 83.24,
+    "end": 85.28,
+    "text": " And you can do that with the help of programming."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 85.44,
+    "end": 86.72,
+    "text": " So what is ECMAScript?"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 86.72,
+    "end": 88.24,
+    "text": " It is a standard of JavaScript."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 88.24,
+    "end": 90.36,
+    "text": " Which helps you guys to maintain JavaScript."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 90.36,
+    "end": 92.16,
+    "text": " That is, the creators of JavaScript."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 92.16,
+    "end": 95.48,
+    "text": " It helps them to maintain JavaScript."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 95.48,
+    "end": 97.68,
+    "text": " So new features keep being added in JavaScript."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 97.68,
+    "end": 98.96000000000001,
+    "text": " That's why ECMAScript too."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 98.96000000000001,
+    "end": 100.96000000000001,
+    "text": " Because it is the standard of JavaScript."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 100.96000000000001,
+    "end": 103.84,
+    "text": " New updates keep coming for it too."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 103.84,
+    "end": 106.84,
+    "text": " And according to those updates, new features come."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 106.84,
+    "end": 111.68,
+    "text": " And the recent version of ECMAScript has a lot of good features."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 111.68,
+    "end": 113.96000000000001,
+    "text": " You guys can go to Wikipedia and read about it."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 113.96,
+    "end": 115.27999999999999,
+    "text": " Which version is the latest?"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 115.27999999999999,
+    "end": 117.28,
+    "text": " When you are watching this video."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 117.28,
+    "end": 121.91999999999999,
+    "text": " But again, most of the modern JavaScript features have been implemented."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 121.91999999999999,
+    "end": 123.28,
+    "text": " How to execute JavaScript?"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 123.28,
+    "end": 126.55999999999999,
+    "text": " I have already told you that you can do it in your browser."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 126.55999999999999,
+    "end": 129.92,
+    "text": " So I will quickly make a folder named video55."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 129.92,
+    "end": 131.2,
+    "text": " Video55."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 131.2,
+    "end": 135.88,
+    "text": " And I will close video54 here."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 135.88,
+    "end": 138.88,
+    "text": " And I will open video55 in VS Code."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 138.88,
+    "end": 140.88,
+    "text": " So as you can see here."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 141.0,
+    "end": 144.0,
+    "text": " I will put index.html here."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 144.0,
+    "end": 146.72,
+    "text": " I will put boilerplate template here."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 146.72,
+    "end": 151.44,
+    "text": " And I will write JavaScript variables here."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 151.44,
+    "end": 153.44,
+    "text": " So I will tell you about JavaScript variables."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 153.44,
+    "end": 155.44,
+    "text": " And I will tell you about data types."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 155.44,
+    "end": 156.84,
+    "text": " So what is a variable?"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 156.84,
+    "end": 159.84,
+    "text": " A variable is basically a container that stores value."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 159.84,
+    "end": 161.24,
+    "text": " That value can be a number."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 161.24,
+    "end": 162.8,
+    "text": " That value can be a string."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 162.8,
+    "end": 164.8,
+    "text": " That value can be a floating point number."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 164.8,
+    "end": 166.56,
+    "text": " Which is a decimal number."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 166.56,
+    "end": 169.28,
+    "text": " And that value can also be a JavaScript object."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 169.28,
+    "end": 170.76,
+    "text": " About which we will read."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 170.76,
+    "end": 176.76,
+    "text": " But I want to tell you how you will use a variable."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 176.76,
+    "end": 178.95999999999998,
+    "text": " So I will make a script.js here."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 178.95999999999998,
+    "end": 181.6,
+    "text": " And I will include script.js here."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 181.6,
+    "end": 184.44,
+    "text": " So I will write script.js here."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 184.44,
+    "end": 186.07999999999998,
+    "text": " And whatever I am going to write here."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 186.07999999999998,
+    "end": 188.32,
+    "text": " You will see it here in my console."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 188.32,
+    "end": 191.68,
+    "text": " So when I preview index.html."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 191.68,
+    "end": 194.84,
+    "text": " And let me show you the console by right clicking."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 194.84,
+    "end": 197.44,
+    "text": " So as soon as I right click here, you will see the console."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 197.44,
+    "end": 199.2,
+    "text": " So if I write console.log here."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 199.2,
+    "end": 199.95999999999998,
+    "text": " So you will see it."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 199.96,
+    "end": 202.96,
+    "text": " So we already talked about this in the last video."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 202.96,
+    "end": 206.96,
+    "text": " Hey, this is tutorial 2 of JS."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 206.96,
+    "end": 208.96,
+    "text": " In fact, I should write Tutorial 55."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 208.96,
+    "end": 212.96,
+    "text": " Tutorial 55 because this is a part of the Sigma Web Development course."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 212.96,
+    "end": 216.96,
+    "text": " If you don't know, then this is a part of the Sigma Web Development course I made."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 216.96,
+    "end": 219.96,
+    "text": " If you have searched from somewhere and come to this video."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 219.96,
+    "end": 220.96,
+    "text": " So I want to tell you."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 220.96,
+    "end": 221.96,
+    "text": " Access it."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 221.96,
+    "end": 223.96,
+    "text": " There are a lot of dangerous things to make in it."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 223.96,
+    "end": 225.96,
+    "text": " We have made all of them so far."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 225.96,
+    "end": 227.96,
+    "text": " So let's come back to JavaScript variables."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 227.96,
+    "end": 229.96,
+    "text": " Hey, this is Tutorial 55."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 229.96,
+    "end": 231.96,
+    "text": " I have written it here."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 231.96,
+    "end": 234.96,
+    "text": " Why did it come? Because I wrote console.log here."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 234.96,
+    "end": 236.96,
+    "text": " So I got to see its output here."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 236.96,
+    "end": 237.96,
+    "text": " Great."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 237.96,
+    "end": 240.96,
+    "text": " Now I will tell you how I will make a variable."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 240.96,
+    "end": 245.96,
+    "text": " First of all, I will write var a is equal to 5."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 245.96,
+    "end": 248.96,
+    "text": " Then I will write var b is equal to 6."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 248.96,
+    "end": 251.96,
+    "text": " And I will terminate the statement by putting semicolon here."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 251.96,
+    "end": 252.96,
+    "text": " I wrote a value of 5."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 252.96,
+    "end": 254.96,
+    "text": " Give b value of 6."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 254.96,
+    "end": 256.96000000000004,
+    "text": " Then I will do console.log a plus b."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 256.96,
+    "end": 257.96,
+    "text": " What will I get?"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 257.96,
+    "end": 258.96,
+    "text": " I will get 11."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 258.96,
+    "end": 259.96,
+    "text": " I will get 11."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 259.96,
+    "end": 261.96,
+    "text": " So you guys see here I will get 11."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 261.96,
+    "end": 263.96,
+    "text": " I got to see 11."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 263.96,
+    "end": 265.96,
+    "text": " Now I can add more numbers in this 11."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 265.96,
+    "end": 267.96,
+    "text": " If I add a plus b plus 8."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 267.96,
+    "end": 269.96,
+    "text": " So here I will get to see 19."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 269.96,
+    "end": 272.96,
+    "text": " So basic arithmetic is possible with JavaScript."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 272.96,
+    "end": 274.96,
+    "text": " And this is our a."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 274.96,
+    "end": 275.96,
+    "text": " This is the number."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 275.96,
+    "end": 279.96,
+    "text": " Automatically JavaScript has found that the data type of this is a number."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 279.96,
+    "end": 281.96,
+    "text": " If I had written something like this."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 281.96,
+    "end": 283.96,
+    "text": " var c is equal to Harry."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 283.96,
+    "end": 286.96,
+    "text": " So automatically JavaScript would have found that it is written in double quote."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 286.96,
+    "end": 288.96,
+    "text": " It means it is a string."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 288.96,
+    "end": 290.96,
+    "text": " String means collection of characters."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 290.96,
+    "end": 293.96,
+    "text": " So this data type is our string type."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 293.96,
+    "end": 301.96,
+    "text": " And we can use a type of operator to find the data type of any variable."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 301.96,
+    "end": 303.96,
+    "text": " So if I write console.log."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 303.96,
+    "end": 305.96,
+    "text": " And I write type of a."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 305.96,
+    "end": 307.96,
+    "text": " Then after this I will print type of b by putting a comma."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 307.96,
+    "end": 310.96,
+    "text": " Then I will print type of c by putting a comma."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 310.96,
+    "end": 312.96,
+    "text": " So the types of a, b and c will come."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 312.96,
+    "end": 314.96,
+    "text": " So a number, b number, c string."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 314.96,
+    "end": 316.96,
+    "text": " So this can be done very easily."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 316.96,
+    "end": 319.96,
+    "text": " And I don't think you guys are surprised to know this."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 319.96,
+    "end": 321.96,
+    "text": " Because this is a very basic thing."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 321.96,
+    "end": 323.96,
+    "text": " The best thing is the JavaScript notes."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 323.96,
+    "end": 325.96,
+    "text": " In which I have made things very easy for you."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 325.96,
+    "end": 328.96,
+    "text": " And if you guys, maybe I haven't talked about it much."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 328.96,
+    "end": 331.96,
+    "text": " But if you guys have not accessed the HTML and CSS notes."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 331.96,
+    "end": 332.96,
+    "text": " Then do that too."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 332.96,
+    "end": 334.96,
+    "text": " Because I have packed things in one place."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 334.96,
+    "end": 338.96,
+    "text": " So I don't think it can be better to refer to you."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 338.96,
+    "end": 340.96,
+    "text": " And it is written very short concise to the point."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 340.96,
+    "end": 343.96,
+    "text": " The things you guys would want to make big projects."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 343.96,
+    "end": 345.96,
+    "text": " I have written only that much."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 345.96,
+    "end": 347.96,
+    "text": " Now it is not that I write anything here."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 347.96,
+    "end": 349.96,
+    "text": " I write anything in one place."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 349.96,
+    "end": 351.96,
+    "text": " There are some rules to choose this name."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 351.96,
+    "end": 354.96,
+    "text": " Like when you are small, your mom must have kept your name."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 354.96,
+    "end": 356.96,
+    "text": " Rahul must have kept, Shubham must have kept."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 356.96,
+    "end": 358.96,
+    "text": " Whatever name you have kept."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 358.96,
+    "end": 360.96,
+    "text": " If you accept your name."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 360.96,
+    "end": 361.96,
+    "text": " They keep something like this."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 361.96,
+    "end": 364.96,
+    "text": " Underscore underscore ampersand dollar semicolon."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 364.96,
+    "end": 365.96,
+    "text": " So how do you feel?"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 365.96,
+    "end": 366.96,
+    "text": " Tell me in the comment below."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 366.96,
+    "end": 367.96,
+    "text": " I feel like this."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 367.96,
+    "end": 369.96,
+    "text": " You don't feel good."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 369.96,
+    "end": 370.96,
+    "text": " If you were a troll."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 370.96,
+    "end": 373.96,
+    "text": " What is this underscore underscore dollar semicolon?"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 373.96,
+    "end": 374.96,
+    "text": " What is underscore?"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 374.96,
+    "end": 376.96,
+    "text": " So you understand that you guys would have a problem."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 376.96,
+    "end": 378.96,
+    "text": " So that's why rules are made."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 378.96,
+    "end": 380.96,
+    "text": " The name should be such that it is fun to take."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 380.96,
+    "end": 383.96,
+    "text": " The name should be such that if someone ever said it."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 383.96,
+    "end": 384.96,
+    "text": " So it won't feel like."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 384.96,
+    "end": 386.96,
+    "text": " I don't know which language is speaking."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 386.96,
+    "end": 388.96,
+    "text": " The name is fine."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 388.96,
+    "end": 390.96,
+    "text": " Its rules are in JavaScript too."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 390.96,
+    "end": 393.96,
+    "text": " You can use letter, digit, underscore and dollar sign."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 393.96,
+    "end": 398.96,
+    "text": " But your name should start with a dollar."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 398.96,
+    "end": 399.96,
+    "text": " With underscore or letter."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 399.96,
+    "end": 401.96,
+    "text": " Can't start with a number."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 401.96,
+    "end": 403.96,
+    "text": " That is, if I do something like this."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 403.96,
+    "end": 406.96,
+    "text": " Where underscore a is equal to."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 406.96,
+    "end": 408.96,
+    "text": " Assume Shubham."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 408.96,
+    "end": 409.96,
+    "text": " So this will work."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 409.96,
+    "end": 411.96,
+    "text": " But if I write where."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 411.96,
+    "end": 414.96,
+    "text": " Fifty-five a is equal to Rohan."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 414.96,
+    "end": 415.96,
+    "text": " So this will not work."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 415.96,
+    "end": 416.96,
+    "text": " Why won't it work?"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 416.96,
+    "end": 418.96,
+    "text": " Because you can't start with a number."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 418.96,
+    "end": 420.96,
+    "text": " We don't use where in JavaScript."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 420.96,
+    "end": 423.96,
+    "text": " I will tell you why we should use let."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 423.96,
+    "end": 425.96,
+    "text": " In most of the cases."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 425.96,
+    "end": 427.96,
+    "text": " But for now I tell you that it is invalid."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 427.96,
+    "end": 429.96,
+    "text": " Because we started with a number in it."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 429.96,
+    "end": 430.96,
+    "text": " So these are the rules."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 430.96,
+    "end": 431.96,
+    "text": " And another rule is that."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 431.96,
+    "end": 433.96,
+    "text": " The variable names of JavaScript."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 433.96,
+    "end": 434.96,
+    "text": " They are case sensitive."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 434.96,
+    "end": 436.96,
+    "text": " That is, if you wrote this Harry."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 436.96,
+    "end": 438.96,
+    "text": " I will zoom in and show you."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 438.96,
+    "end": 439.96,
+    "text": " This one is written by Harry."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 439.96,
+    "end": 440.96,
+    "text": " This one is written by Harry."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 440.96,
+    "end": 441.96,
+    "text": " Both are different."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 441.96,
+    "end": 443.96,
+    "text": " Because it has H capital."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 443.96,
+    "end": 444.96,
+    "text": " It has H small."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 444.96,
+    "end": 446.96,
+    "text": " So the cases are important."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 446.96,
+    "end": 448.96,
+    "text": " So this thing should come to you."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 448.96,
+    "end": 450.96,
+    "text": " Now here."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 450.96,
+    "end": 452.96,
+    "text": " What happens in where versus let JavaScript?"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 452.96,
+    "end": 453.96,
+    "text": " I tell you."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 453.96,
+    "end": 455.96,
+    "text": " So where is globally scoped."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 455.96,
+    "end": 457.96,
+    "text": " Let and const are block scoped."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 457.96,
+    "end": 459.96,
+    "text": " What does this mean?"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 459.96,
+    "end": 461.96,
+    "text": " Let you have used anywhere."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 461.96,
+    "end": 462.96,
+    "text": " So the block you have used."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 462.96,
+    "end": 463.96,
+    "text": " It will happen there."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 463.96,
+    "end": 465.96,
+    "text": " If you have used let outside."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 465.96,
+    "end": 467.96,
+    "text": " So it will be available globally outside."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 467.96,
+    "end": 468.96,
+    "text": " Variable."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 468.96,
+    "end": 470.96,
+    "text": " Let me tell you a little more about this."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 470.96,
+    "end": 472.96,
+    "text": " Whenever we go into any if statement."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 472.96,
+    "end": 474.96,
+    "text": " And after that let."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 474.96,
+    "end": 476.96,
+    "text": " So you guys have that value."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 476.96,
+    "end": 478.96,
+    "text": " It is only available in that block."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 478.96,
+    "end": 481.96,
+    "text": " We have a very good use of const."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 481.96,
+    "end": 483.96,
+    "text": " If I wrote const a is equal to 6."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 483.96,
+    "end": 485.96,
+    "text": " I wrote a1 is equal to 6."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 485.96,
+    "end": 487.96,
+    "text": " After this I can't change it again."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 487.96,
+    "end": 489.96,
+    "text": " A1 is equal to a1 plus 1."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 489.96,
+    "end": 490.96,
+    "text": " Can't do."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 490.96,
+    "end": 492.96,
+    "text": " Otherwise I can do a is equal to a plus 1."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 492.96,
+    "end": 493.96,
+    "text": " Here."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 493.96,
+    "end": 494.96,
+    "text": " Okay."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 494.96,
+    "end": 495.96,
+    "text": " This is allowed."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 495.96,
+    "end": 496.96,
+    "text": " But it is not allowed."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 496.96,
+    "end": 497.96,
+    "text": " Because it is constant."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 497.96,
+    "end": 498.96,
+    "text": " Okay."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 498.96,
+    "end": 500.96,
+    "text": " So constant means you can't change its value."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 500.96,
+    "end": 501.96,
+    "text": " Why is it necessary?"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 501.96,
+    "end": 503.96,
+    "text": " Sometimes we want that our variable."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 503.96,
+    "end": 505.96,
+    "text": " Even by mistake."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 505.96,
+    "end": 506.96,
+    "text": " Do not change."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 506.96,
+    "end": 507.96,
+    "text": " Through us."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 507.96,
+    "end": 508.96,
+    "text": " And you guys will say."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 508.96,
+    "end": 509.96,
+    "text": " Why will it be by mistake?"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 509.96,
+    "end": 510.96,
+    "text": " Mistake happens in big code base."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 510.96,
+    "end": 511.96,
+    "text": " And you will want."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 511.96,
+    "end": 512.96,
+    "text": " That some things never change."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 512.96,
+    "end": 514.96,
+    "text": " Now you will try to change it here."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 514.96,
+    "end": 515.96,
+    "text": " You will get an error."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 515.96,
+    "end": 517.96,
+    "text": " And you will get that error in your console."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 517.96,
+    "end": 518.96,
+    "text": " And that error will look like this."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 518.96,
+    "end": 520.96,
+    "text": " That assignment to constant variable is not allowed."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 520.96,
+    "end": 521.96,
+    "text": " Okay."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 521.96,
+    "end": 522.96,
+    "text": " So if you want that assignment is not allowed."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 522.96,
+    "end": 523.96,
+    "text": " Of constant variable."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 523.96,
+    "end": 524.96,
+    "text": " So you guys."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 524.96,
+    "end": 525.96,
+    "text": " Can do it this way."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 525.96,
+    "end": 527.96,
+    "text": " So const a1 is equal to 6."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 527.96,
+    "end": 528.96,
+    "text": " A1 is equal to a1 plus 1."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 528.96,
+    "end": 530.96,
+    "text": " This is not allowed."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 530.96,
+    "end": 531.96,
+    "text": " This is simply not allowed."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 531.96,
+    "end": 532.96,
+    "text": " I write here."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 532.96,
+    "end": 533.96,
+    "text": " Not allowed."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 533.96,
+    "end": 534.96,
+    "text": " So that you guys know."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 534.96,
+    "end": 535.96,
+    "text": " And I write here too."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 535.96,
+    "end": 537.96,
+    "text": " Not allowed."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 537.96,
+    "end": 538.96,
+    "text": " Okay."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 538.96,
+    "end": 539.96,
+    "text": " So that you guys know."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 539.96,
+    "end": 540.96,
+    "text": " This is not allowed."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 540.96,
+    "end": 541.96,
+    "text": " And you don't have to do this."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 541.96,
+    "end": 542.96,
+    "text": " I write here."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 542.96,
+    "end": 543.96,
+    "text": " Not allowed."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 543.96,
+    "end": 544.96,
+    "text": " Because."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 544.96,
+    "end": 546.96,
+    "text": " Because a1 is constant."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 546.96,
+    "end": 547.96,
+    "text": " Constant."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 547.96,
+    "end": 548.96,
+    "text": " Okay."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 548.96,
+    "end": 549.96,
+    "text": " Constant."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 549.96,
+    "end": 550.96,
+    "text": " So whenever you."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 550.96,
+    "end": 552.96,
+    "text": " Write modern JavaScript code."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 552.96,
+    "end": 553.96,
+    "text": " Then you use let."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 553.96,
+    "end": 554.96,
+    "text": " Always."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 554.96,
+    "end": 556.96,
+    "text": " I will replace all the var with let."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 556.96,
+    "end": 558.96,
+    "text": " And we will use let."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 558.96,
+    "end": 560.96,
+    "text": " Because I wrote let outside."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 560.96,
+    "end": 562.96,
+    "text": " So it automatically became a global variable."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 562.96,
+    "end": 563.96,
+    "text": " Okay."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 563.96,
+    "end": 564.96,
+    "text": " Now whenever I make any block."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 564.96,
+    "end": 565.96,
+    "text": " Like this."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 565.96,
+    "end": 566.96,
+    "text": " Like I go inside if."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 566.96,
+    "end": 567.96,
+    "text": " Or loops will fall."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 567.96,
+    "end": 568.96,
+    "text": " I go inside while loop."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 568.96,
+    "end": 570.96,
+    "text": " Or if I make a block like this."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 570.96,
+    "end": 571.96,
+    "text": " If I make this block."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 571.96,
+    "end": 572.96,
+    "text": " Console.log a."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 572.96,
+    "end": 574.96,
+    "text": " I do a."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 574.96,
+    "end": 576.96,
+    "text": " I remove these two console logs."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 576.96,
+    "end": 577.96,
+    "text": " Console.log a."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 577.96,
+    "end": 579.96,
+    "text": " Then you will get to see 6."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 579.96,
+    "end": 580.96,
+    "text": " Why will you get to see 6."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 580.96,
+    "end": 582.96,
+    "text": " Because it took this global one."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 582.96,
+    "end": 583.96,
+    "text": " And here because I have."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 583.96,
+    "end": 584.96,
+    "text": " After 5."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 584.96,
+    "end": 585.96,
+    "text": " A is equal to a plus 1."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 585.96,
+    "end": 586.96,
+    "text": " So the value of a became 6."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 586.96,
+    "end": 587.96,
+    "text": " If I comment this out."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 587.96,
+    "end": 589.96,
+    "text": " Then a will show me 5."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 589.96,
+    "end": 590.96,
+    "text": " As you can see here."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 590.96,
+    "end": 592.96,
+    "text": " A is showing me 5."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 592.96,
+    "end": 593.96,
+    "text": " But if I have my own here."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 593.96,
+    "end": 595.96,
+    "text": " Let a is equal to."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 595.96,
+    "end": 597.96,
+    "text": " You know I have made it 66."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 597.96,
+    "end": 598.96,
+    "text": " So now it will show me 66."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 598.96,
+    "end": 599.96,
+    "text": " But as soon as I."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 599.96,
+    "end": 600.96,
+    "text": " After this block."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 600.96,
+    "end": 601.96,
+    "text": " I will do console.log."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 601.96,
+    "end": 602.96,
+    "text": " And I will do a."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 602.96,
+    "end": 604.96,
+    "text": " So it will not show me 66."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 604.96,
+    "end": 605.96,
+    "text": " Because let is block scoped."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 605.96,
+    "end": 607.96,
+    "text": " It's scope is inside this block."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 607.96,
+    "end": 609.96,
+    "text": " So this a will refer to this."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 609.96,
+    "end": 610.96,
+    "text": " Who will refer to this."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 610.96,
+    "end": 611.96,
+    "text": " To 5."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 611.96,
+    "end": 613.96,
+    "text": " So my output will be 66."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 613.96,
+    "end": 614.96,
+    "text": " And then it will be 5."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 614.96,
+    "end": 615.96,
+    "text": " You can see here."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 615.96,
+    "end": 616.96,
+    "text": " First it will be 66."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 616.96,
+    "end": 617.96,
+    "text": " Then it will be 5."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 617.96,
+    "end": 618.96,
+    "text": " Because let is block scoped."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 618.96,
+    "end": 619.96,
+    "text": " If I had done the same thing."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 619.96,
+    "end": 620.96,
+    "text": " With var."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 620.96,
+    "end": 621.96,
+    "text": " If I had done the same thing."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 621.96,
+    "end": 622.96,
+    "text": " With var."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 622.96,
+    "end": 623.96,
+    "text": " I will show you."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 623.96,
+    "end": 624.96,
+    "text": " What would have happened."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 624.96,
+    "end": 625.96,
+    "text": " I do var here."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 625.96,
+    "end": 626.96,
+    "text": " And."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 626.96,
+    "end": 627.96,
+    "text": " I do var here."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 627.96,
+    "end": 628.96,
+    "text": " Okay."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 628.96,
+    "end": 629.96,
+    "text": " So when I do var here."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 629.96,
+    "end": 630.96,
+    "text": " And I do var here."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 630.96,
+    "end": 631.96,
+    "text": " Then I will print a."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 631.96,
+    "end": 633.96,
+    "text": " So see both places will be 66."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 633.96,
+    "end": 635.96,
+    "text": " Because var is globally scoped."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 635.96,
+    "end": 636.96,
+    "text": " Its block is not scoped."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 636.96,
+    "end": 638.96,
+    "text": " When I am doing a here 66."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 638.96,
+    "end": 640.96,
+    "text": " And then I have done a here 5."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 640.96,
+    "end": 642.96,
+    "text": " So as soon as a comes here."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 642.96,
+    "end": 643.96,
+    "text": " It will be 66 globally."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 643.96,
+    "end": 645.96,
+    "text": " And when I print it here."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 645.96,
+    "end": 646.96,
+    "text": " It will be 66."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 646.96,
+    "end": 647.96,
+    "text": " And when I do it here."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 647.96,
+    "end": 648.96,
+    "text": " It will be 66."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 648.96,
+    "end": 649.96,
+    "text": " That's why we want."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 649.96,
+    "end": 650.96,
+    "text": " That we always use let."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 650.96,
+    "end": 651.96,
+    "text": " So that we."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 651.96,
+    "end": 653.96,
+    "text": " The variables of our block level."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 653.96,
+    "end": 654.96,
+    "text": " They."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 654.96,
+    "end": 656.96,
+    "text": " Keep their scope inside this block."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 656.96,
+    "end": 657.96,
+    "text": " And use them here."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 657.96,
+    "end": 659.96,
+    "text": " And our global variables."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 659.96,
+    "end": 661.96,
+    "text": " It would be better if it does not interfere with them."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 661.96,
+    "end": 663.96,
+    "text": " If it does not exist in the block."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 663.96,
+    "end": 664.96,
+    "text": " 66."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 664.96,
+    "end": 666.96,
+    "text": " Then it will look at the global scope."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 666.96,
+    "end": 667.96,
+    "text": " Which is 5 here."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 667.96,
+    "end": 669.96,
+    "text": " That's why you will get to see 5 and 5 output."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 669.96,
+    "end": 672.96,
+    "text": " As you can see on your screen."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 672.96,
+    "end": 673.96,
+    "text": " Okay."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 673.96,
+    "end": 674.96,
+    "text": " So this is our."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 674.96,
+    "end": 675.96,
+    "text": " JavaScript variables."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 675.96,
+    "end": 677.96,
+    "text": " Initialize the rule."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 677.96,
+    "end": 679.96,
+    "text": " There are some more caveats."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 679.96,
+    "end": 680.96,
+    "text": " Which I have written here."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 680.96,
+    "end": 681.96,
+    "text": " You read it."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 681.96,
+    "end": 682.96,
+    "text": " Okay."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 682.96,
+    "end": 683.96,
+    "text": " I want to save as much time as possible."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 683.96,
+    "end": 685.96,
+    "text": " So here about variables."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 685.96,
+    "end": 687.96,
+    "text": " The interview questions of let and where."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 687.96,
+    "end": 688.96,
+    "text": " Will be solved from this."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 688.96,
+    "end": 690.96,
+    "text": " Your 6 points."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 690.96,
+    "end": 691.96,
+    "text": " You read it."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 691.96,
+    "end": 692.96,
+    "text": " Go to codewithari.com."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 692.96,
+    "end": 693.96,
+    "text": " Click on notes here."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 693.96,
+    "end": 694.96,
+    "text": " You can access it."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 694.96,
+    "end": 695.96,
+    "text": " Notes from here."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 695.96,
+    "end": 696.96,
+    "text": " So now all of you do one thing."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 696.96,
+    "end": 698.96,
+    "text": " Keep your copy of the notes."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 698.96,
+    "end": 699.96,
+    "text": " And if possible."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 699.96,
+    "end": 700.96,
+    "text": " Print it too."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 700.96,
+    "end": 701.96,
+    "text": " I have no benefit in this."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 701.96,
+    "end": 702.96,
+    "text": " Notes are freely available."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 702.96,
+    "end": 703.96,
+    "text": " On codewithari.com."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 703.96,
+    "end": 704.96,
+    "text": " You will print it by accessing it."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 704.96,
+    "end": 706.96,
+    "text": " From your local Xerox shop."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 706.96,
+    "end": 707.96,
+    "text": " I have no benefit in this."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 707.96,
+    "end": 708.96,
+    "text": " But even after that."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 708.96,
+    "end": 709.96,
+    "text": " I will push you."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 709.96,
+    "end": 710.96,
+    "text": " That you print these notes."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 710.96,
+    "end": 712.96,
+    "text": " Because it will be very beneficial for you."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 712.96,
+    "end": 713.96,
+    "text": " When it will be on your table."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 713.96,
+    "end": 715.96,
+    "text": " Notes will be very easy for you."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 715.96,
+    "end": 716.96,
+    "text": " If you keep spiral binding."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 716.96,
+    "end": 717.96,
+    "text": " It will be even better."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 717.96,
+    "end": 718.96,
+    "text": " I am just telling you."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 718.96,
+    "end": 719.96,
+    "text": " Okay."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 719.96,
+    "end": 720.96,
+    "text": " If you can do HTML, CSS."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 720.96,
+    "end": 721.96,
+    "text": " There is no better thing than this."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 721.96,
+    "end": 723.96,
+    "text": " Notes will help you in lifetime."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 723.96,
+    "end": 725.96,
+    "text": " Now I will tell you in the next video."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 725.96,
+    "end": 726.96,
+    "text": " What are objects?"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 726.96,
+    "end": 727.96,
+    "text": " And what is primitive data type?"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 727.96,
+    "end": 728.96,
+    "text": " Now in JavaScript."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 728.96,
+    "end": 730.96,
+    "text": " There are two types of data types."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 730.96,
+    "end": 731.96,
+    "text": " One is primitive data type."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 731.96,
+    "end": 732.96,
+    "text": " And one is object."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 732.96,
+    "end": 734.96,
+    "text": " You can say something like this to the object."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 734.96,
+    "end": 736.96,
+    "text": " That it is a user-defined data type."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 736.96,
+    "end": 737.96,
+    "text": " And your favorite data type."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 737.96,
+    "end": 739.96,
+    "text": " You can make it with the help of primitive data types."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 739.96,
+    "end": 741.96,
+    "text": " So what are primitive data types?"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 741.96,
+    "end": 742.96,
+    "text": " There are some basic data types."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 742.96,
+    "end": 743.96,
+    "text": " In JavaScript."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 743.96,
+    "end": 746.96,
+    "text": " Which are the basic building blocks of other data types."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 746.96,
+    "end": 747.96,
+    "text": " Here there is null."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 747.96,
+    "end": 748.96,
+    "text": " Number."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 748.96,
+    "end": 749.96,
+    "text": " String."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 749.96,
+    "end": 750.96,
+    "text": " Symbol."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 750.96,
+    "end": 751.96,
+    "text": " Undefined."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 751.96,
+    "end": 752.96,
+    "text": " Boolean."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 752.96,
+    "end": 753.96,
+    "text": " And big int."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 753.96,
+    "end": 754.96,
+    "text": " These are the seven primitive data types."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 754.96,
+    "end": 755.96,
+    "text": " In this, the null."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 755.96,
+    "end": 756.96,
+    "text": " You can write it like this."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 756.96,
+    "end": 757.96,
+    "text": " NULL."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 757.96,
+    "end": 758.96,
+    "text": " Which means nothing."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 758.96,
+    "end": 760.96,
+    "text": " And we have a number."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 760.96,
+    "end": 761.96,
+    "text": " Number means any number."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 761.96,
+    "end": 762.96,
+    "text": " Like 6.66."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 762.96,
+    "end": 763.96,
+    "text": " You have written."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 763.96,
+    "end": 764.96,
+    "text": " That is a number."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 764.96,
+    "end": 765.96,
+    "text": " 6 is also a number."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 765.96,
+    "end": 766.96,
+    "text": " 10 is also a number."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 766.96,
+    "end": 767.96,
+    "text": " String."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 767.96,
+    "end": 768.96,
+    "text": " Whatever you write in double quote."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 768.96,
+    "end": 769.96,
+    "text": " That is a string."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 769.96,
+    "end": 770.96,
+    "text": " I will tell you about the symbol."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 770.96,
+    "end": 771.96,
+    "text": " If you want to know the symbol."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 771.96,
+    "end": 772.96,
+    "text": " For once."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 772.96,
+    "end": 773.96,
+    "text": " Just as a beginner developer."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 773.96,
+    "end": 774.96,
+    "text": " If you skip it."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 774.96,
+    "end": 775.96,
+    "text": " That should be fine."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 775.96,
+    "end": 776.96,
+    "text": " But I will tell you in the future."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 776.96,
+    "end": 777.96,
+    "text": " What is the symbol in this course."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 777.96,
+    "end": 778.96,
+    "text": " For now."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 778.96,
+    "end": 779.96,
+    "text": " You can take it with a pinch of salt."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 779.96,
+    "end": 780.96,
+    "text": " But undefined means."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 780.96,
+    "end": 781.96,
+    "text": " Any variable you have declared."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 781.96,
+    "end": 782.96,
+    "text": " There is no value in it."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 782.96,
+    "end": 783.96,
+    "text": " So it is undefined."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 783.96,
+    "end": 784.96,
+    "text": " Okay."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 784.96,
+    "end": 785.96,
+    "text": " After this."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 785.96,
+    "end": 786.96,
+    "text": " There is Boolean."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 786.96,
+    "end": 787.96,
+    "text": " Which has two values."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 787.96,
+    "end": 788.96,
+    "text": " True and false."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 788.96,
+    "end": 789.96,
+    "text": " After this."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 789.96,
+    "end": 790.96,
+    "text": " There is big int."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 790.96,
+    "end": 791.96,
+    "text": " Which helps in storing big integers."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 791.96,
+    "end": 793.96,
+    "text": " So let's see all these data types one by one."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 793.96,
+    "end": 795.96,
+    "text": " So I told you all these things."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 795.96,
+    "end": 796.96,
+    "text": " What is a block scope?"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 796.96,
+    "end": 797.96,
+    "text": " What is this?"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 797.96,
+    "end": 798.96,
+    "text": " Now what will I do here?"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 798.96,
+    "end": 799.96,
+    "text": " I will write."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 799.96,
+    "end": 800.96,
+    "text": " Let x is equal to."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 800.96,
+    "end": 801.96,
+    "text": " And I will write here."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 801.96,
+    "end": 802.96,
+    "text": " Harry."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 802.96,
+    "end": 803.96,
+    "text": " And after this."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 803.96,
+    "end": 804.96,
+    "text": " I will put a semicolon here."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 804.96,
+    "end": 805.96,
+    "text": " And I will write here."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 805.96,
+    "end": 806.96,
+    "text": " Let y is equal to 22."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 806.96,
+    "end": 807.96,
+    "text": " Then I will write."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 807.96,
+    "end": 808.96,
+    "text": " Let z is equal to."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 808.96,
+    "end": 809.96,
+    "text": " And I will write 3.55."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 809.96,
+    "end": 810.96,
+    "text": " And I will also put a semicolon here."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 810.96,
+    "end": 811.96,
+    "text": " After this."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 811.96,
+    "end": 812.96,
+    "text": " I will write here."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 812.96,
+    "end": 813.96,
+    "text": " Const."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 813.96,
+    "end": 814.96,
+    "text": " And I will write."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 814.96,
+    "end": 815.96,
+    "text": " C is equal to true."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 815.96,
+    "end": 816.96,
+    "text": " This means."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 816.96,
+    "end": 817.96,
+    "text": " I can't change it."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 817.96,
+    "end": 818.96,
+    "text": " Actually."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 818.96,
+    "end": 819.96,
+    "text": " I have used c above."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 819.96,
+    "end": 820.96,
+    "text": " So here."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 820.96,
+    "end": 821.96,
+    "text": " The red line is coming."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 821.96,
+    "end": 822.96,
+    "text": " Why are you defining c again and again."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 822.96,
+    "end": 823.96,
+    "text": " While it is."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 823.96,
+    "end": 824.96,
+    "text": " It is not true."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 824.96,
+    "end": 825.96,
+    "text": " So I will write."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 825.96,
+    "end": 826.96,
+    "text": " Let x is equal to."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 826.96,
+    "end": 827.96,
+    "text": " And I will write."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 827.96,
+    "end": 828.96,
+    "text": " Harry."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 828.96,
+    "end": 829.96,
+    "text": " You can't change a property."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 829.96,
+    "end": 830.96,
+    "text": " When you are."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 830.96,
+    "end": 831.96,
+    "text": " Defining it again and again."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 831.96,
+    "end": 832.96,
+    "text": " While it is."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 832.96,
+    "end": 833.96,
+    "text": " It is let."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 833.96,
+    "end": 834.96,
+    "text": " So you can't redefine it again as a constant."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 834.96,
+    "end": 835.96,
+    "text": " I was getting this warning."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 835.96,
+    "end": 836.96,
+    "text": " Here what is good."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 836.96,
+    "end": 837.96,
+    "text": " The browser tells you."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 837.96,
+    "end": 838.96,
+    "text": " That."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 838.96,
+    "end": 839.96,
+    "text": " You are doing this thing wrong."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 839.96,
+    "end": 840.96,
+    "text": " I really like this thing."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 840.96,
+    "end": 841.96,
+    "text": " This is also called linting."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 841.96,
+    "end": 842.96,
+    "text": " This process."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 842.96,
+    "end": 843.96,
+    "text": " JavaScript."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 843.96,
+    "end": 844.96,
+    "text": " There is a linter in vscode."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 844.96,
+    "end": 845.96,
+    "text": " which tells you."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 845.96,
+    "end": 846.96,
+    "text": " Where you are doing wrong."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 846.96,
+    "end": 847.96,
+    "text": " Now I wrote const p is equal to true."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 847.96,
+    "end": 848.96,
+    "text": " So."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 848.96,
+    "end": 849.96,
+    "text": " It cannot be changed."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 849.96,
+    "end": 850.96,
+    "text": " And."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 850.96,
+    "end": 851.96,
+    "text": " If I write let p is equal to true."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 851.96,
+    "end": 852.96,
+    "text": " It can be changed."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 852.96,
+    "end": 853.96,
+    "text": " It is boolean variable."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 853.96,
+    "end": 854.96,
+    "text": " After this."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 854.96,
+    "end": 855.96,
+    "text": " I write."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 855.96,
+    "end": 856.96,
+    "text": " Let q is equal to."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 856.96,
+    "end": 859.6,
+    "text": " U is equal to undefined"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 859.9200000000001,
+    "end": 863.02,
+    "text": " and I will write let R is equal to null"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 863.02,
+    "end": 866.02,
+    "text": " N U double L null"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 866.02,
+    "end": 869.0400000000001,
+    "text": " and if I will lock console.log"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 869.0400000000001,
+    "end": 871.82,
+    "text": " I will write x, y, z and after this I will write"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 871.82,
+    "end": 874.1600000000001,
+    "text": " P, P, Q, R"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 874.1600000000001,
+    "end": 876.96,
+    "text": " I will do this and along with that"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 876.96,
+    "end": 879.0,
+    "text": " I will print all these types"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 879.22,
+    "end": 882.2,
+    "text": " so I am making multiple cursors by pressing alt"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 882.2,
+    "end": 885.2,
+    "text": " if you don't know this multi cursor trick"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 885.2,
+    "end": 888.22,
+    "text": " you can see multiple cursors wherever you click"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 888.22,
+    "end": 891.22,
+    "text": " and if you type off"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 891.22,
+    "end": 893.98,
+    "text": " you will see x, y, z, P, Q, R"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 893.98,
+    "end": 896.8000000000001,
+    "text": " you will see their types"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 896.8000000000001,
+    "end": 899.6800000000001,
+    "text": " here you can see a string"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 899.6800000000001,
+    "end": 902.58,
+    "text": " 22, 3.55, true all these are printed"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 902.58,
+    "end": 905.6800000000001,
+    "text": " and after this their types are string, number, number, boolean, undefined"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 905.6800000000001,
+    "end": 908.6400000000001,
+    "text": " and null's type off is object"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 908.6400000000001,
+    "end": 911.6,
+    "text": " type is null but null's type is"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 911.6,
+    "end": 914.44,
+    "text": " javascript object"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 914.44,
+    "end": 917.4000000000001,
+    "text": " I will give you stack overflow link"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 917.4000000000001,
+    "end": 918.6,
+    "text": " or you can search"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 919.1800000000001,
+    "end": 921.0600000000001,
+    "text": " why is null type of null"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 921.8000000000001,
+    "end": 924.9200000000001,
+    "text": " and this is a big interview question"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 924.9200000000001,
+    "end": 927.8800000000001,
+    "text": " and there is a stack overflow answer which is very old and popular"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 927.8800000000001,
+    "end": 930.86,
+    "text": " so you can read it"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 930.86,
+    "end": 933.9000000000001,
+    "text": " in total it is written that javascript was used for null"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 933.9000000000001,
+    "end": 936.44,
+    "text": " and in specification"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 936.44,
+    "end": 939.44,
+    "text": " type of null was written as object"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 939.44,
+    "end": 942.12,
+    "text": " and many javascript experts"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 942.72,
+    "end": 945.72,
+    "text": " but just say that"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 945.72,
+    "end": 948.7,
+    "text": " because the spec is very old and it is written in spec"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 948.7,
+    "end": 951.68,
+    "text": " that type of null is object"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 951.68,
+    "end": 954.68,
+    "text": " and many old code is relied on it so we can't change it"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 954.68,
+    "end": 957.68,
+    "text": " we can't null type of null we will do object"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 957.68,
+    "end": 960.68,
+    "text": " so this is a question of interview so you can keep it in your mind"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 960.68,
+    "end": 963.68,
+    "text": " type of null is object"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 963.68,
+    "end": 966.6800000000001,
+    "text": " if you want to ask any javascript developer what is type of null"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 966.6800000000001,
+    "end": 969.6800000000001,
+    "text": " he will say yes, then type of null will be written"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 969.68,
+    "end": 972.68,
+    "text": " because object type of null is written"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 972.68,
+    "end": 975.92,
+    "text": " so this is one thing and after this we will move ahead"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 975.92,
+    "end": 978.92,
+    "text": " so we will talk about object"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 978.92,
+    "end": 981.92,
+    "text": " object is a combination of key value pairs in javascript"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 981.92,
+    "end": 984.92,
+    "text": " to make any object in javascript"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 984.92,
+    "end": 987.92,
+    "text": " you can write something like this"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 987.92,
+    "end": 990.92,
+    "text": " and you can use curly brackets"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 990.92,
+    "end": 993.92,
+    "text": " and write something like this"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 993.92,
+    "end": 996.92,
+    "text": " and you can put this name in double quote if there is space"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 996.92,
+    "end": 999.92,
+    "text": " but i am not putting double quote"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 999.92,
+    "end": 1002.92,
+    "text": " now if i write double quote job role"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 1002.92,
+    "end": 1005.92,
+    "text": " because there is space in job role so i am writing in double quote"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 1005.92,
+    "end": 1008.92,
+    "text": " you have to keep this in mind, if i want i can write name in double quote"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 1008.92,
+    "end": 1011.92,
+    "text": " to make it consistent but it is same"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 1011.92,
+    "end": 1014.92,
+    "text": " whether i write name or double quote"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 1014.92,
+    "end": 1017.92,
+    "text": " it is same because there is no space in it"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 1017.92,
+    "end": 1020.92,
+    "text": " but i can't remove double quotes here"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 1020.92,
+    "end": 1023.92,
+    "text": " because there is space so i have to put double quotes"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 1023.92,
+    "end": 1026.92,
+    "text": " so this is key and this is value"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 1026.92,
+    "end": 1029.92,
+    "text": " value can be anything, let's say i write job role"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 1029.92,
+    "end": 1032.92,
+    "text": " and i write 5600, i am writing job code 5600"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 1032.92,
+    "end": 1035.92,
+    "text": " and if i write console.logo"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 1035.92,
+    "end": 1038.92,
+    "text": " then this object will be printed"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 1038.92,
+    "end": 1041.92,
+    "text": " as you can see, object means"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 1041.92,
+    "end": 1044.92,
+    "text": " if we want to write many things about someone or an entity"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 1044.92,
+    "end": 1047.92,
+    "text": " then we can store it like this"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 1047.92,
+    "end": 1050.92,
+    "text": " name is harry, job code is this, you can write everything about harry"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 1050.92,
+    "end": 1053.92,
+    "text": " now if i want to change or add something"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 1053.92,
+    "end": 1056.92,
+    "text": " so i can do like this, i will write o."
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 1056.92,
+    "end": 1059.92,
+    "text": " and i will write salary is equal to"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 1059.92,
+    "end": 1062.92,
+    "text": " and i will write 100 crores and after this"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 1062.92,
+    "end": 1063.92,
+    "text": " if i write console.log o"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 1065.92,
+    "end": 1068.92,
+    "text": " so you can see here that by writing console.log o"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 1068.92,
+    "end": 1071.92,
+    "text": " here 100 crores is added to it"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 1071.92,
+    "end": 1074.92,
+    "text": " so you can alter it"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 1074.92,
+    "end": 1077.92,
+    "text": " now let's say my salary is 500 crores"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 1077.92,
+    "end": 1080.92,
+    "text": " so it will be 500 crores and now i will print"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 1080.92,
+    "end": 1082.92,
+    "text": " console.log object"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 1083.92,
+    "end": 1084.92,
+    "text": " so"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 1085.92,
+    "end": 1087.68,
+    "text": " i wish i had a salary"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 1088.28,
+    "end": 1090.8000000000002,
+    "text": " so here you can see that 500 crores"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 1091.28,
+    "end": 1094.28,
+    "text": " is added, in fact it has changed, earlier salary was 100 crores"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 1094.28,
+    "end": 1097.28,
+    "text": " now it is 500 crores, so like this you can change"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 1097.28,
+    "end": 1100.28,
+    "text": " an object and you can add more keys"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 1100.28,
+    "end": 1103.28,
+    "text": " now after this let's say i want to add one more thing"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 1103.28,
+    "end": 1106.28,
+    "text": " which is boolean, let's say i want to add a key"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 1106.6399999999999,
+    "end": 1109.6399999999999,
+    "text": " isHandsome, so it will be true"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 1109.6399999999999,
+    "end": 1112.6399999999999,
+    "text": " and i can do false and true"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 1112.6399999999999,
+    "end": 1115.6399999999999,
+    "text": " so now if you see the object, it is handsome is true"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 1115.6399999999999,
+    "end": 1118.6399999999999,
+    "text": " so i can add boolean values also if i want"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 1118.6399999999999,
+    "end": 1121.6399999999999,
+    "text": " so i can add more key value pairs in this object"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 1121.6399999999999,
+    "end": 1124.6399999999999,
+    "text": " that is my wish, so you can see here"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 1124.6399999999999,
+    "end": 1127.6399999999999,
+    "text": " like this you can add key value pairs comma separated"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 1127.6399999999999,
+    "end": 1130.6399999999999,
+    "text": " and the value of this key value pair can be any primitive"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 1130.6399999999999,
+    "end": 1133.6399999999999,
+    "text": " in turn it can be an object"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 1133.64,
+    "end": 1136.64,
+    "text": " and we will see later that it can be a function also"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 1136.64,
+    "end": 1139.64,
+    "text": " you can name it as a function only"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 1139.64,
+    "end": 1142.64,
+    "text": " but we will take it easy and you can see here"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 1142.64,
+    "end": 1145.64,
+    "text": " a basic object looks like this, digest this"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 1145.64,
+    "end": 1148.64,
+    "text": " and you can choose the name of this object"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 1148.64,
+    "end": 1151.64,
+    "text": " you can choose ob, obj, it is up to you"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 1151.64,
+    "end": 1154.64,
+    "text": " i am just following the rules of variables"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 1154.64,
+    "end": 1157.64,
+    "text": " you have to keep this in mind"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 1157.64,
+    "end": 1160.64,
+    "text": " so this was about the objects of javascript, i have given a quick quiz"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 1160.64,
+    "end": 1163.64,
+    "text": " you can read these notes and follow the practice set"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 1163.64,
+    "end": 1166.64,
+    "text": " if i am not doing it in the sigma web development course"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 1166.64,
+    "end": 1169.64,
+    "text": " but you can follow the questions"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 1169.64,
+    "end": 1172.64,
+    "text": " you will get a lot of help"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 1172.64,
+    "end": 1175.64,
+    "text": " so i hope you enjoyed this video, if you have not yet"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 1175.64,
+    "end": 1178.64,
+    "text": " accessed the playlist of the sigma web development course"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 1178.64,
+    "end": 1181.64,
+    "text": " access it quickly and write in the comment section"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 1181.64,
+    "end": 1184.64,
+    "text": " this course is looking like a wow"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 1184.64,
+    "end": 1187.64,
+    "text": " if you have seen this video, so that i can know"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 1187.64,
+    "end": 1190.64,
+    "text": " so just write wow in the comment section"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 1190.64,
+    "end": 1193.64,
+    "text": " and whoever writes it will get a heart from me"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 1193.64,
+    "end": 1196.64,
+    "text": " so this is it for now, thank you so much for watching this video"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 1196.64,
+    "end": 1199.64,
+    "text": " and i will see you next time"
+  },
+  {
+    "number": "55",
+    "title": "JavaScript Variables, Data Types & Objects",
+    "start": 1217.64,
+    "end": 1219.64,
+    "text": " Thank you for watching it"
+  }
+]

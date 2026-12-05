@@ -1,0 +1,4601 @@
+[
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 0.0,
+    "end": 3.12,
+    "text": " Guys, in today's video, we are going to start JavaScript."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 3.12,
+    "end": 5.2,
+    "text": " JavaScript is a client-side scripting language"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 5.2,
+    "end": 7.4,
+    "text": " which makes your web pages interactive."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 7.4,
+    "end": 9.200000000000001,
+    "text": " Do you remember we made a Netflix clone"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 9.200000000000001,
+    "end": 11.84,
+    "text": " in which we didn't add any interactivity?"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 11.84,
+    "end": 13.16,
+    "text": " We only added design."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 13.16,
+    "end": 15.76,
+    "text": " It can be made interactive with JavaScript."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 15.76,
+    "end": 20.32,
+    "text": " JavaScript can also be used to make backends with the help of Node.js"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 20.32,
+    "end": 22.36,
+    "text": " which we are definitely going to see in this course."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 22.36,
+    "end": 23.96,
+    "text": " You guys like this video"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 23.96,
+    "end": 26.36,
+    "text": " and write JavaScript in the comment section below"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 26.36,
+    "end": 28.36,
+    "text": " if you are excited for JavaScript this time."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 28.36,
+    "end": 30.759999999999998,
+    "text": " Let's go to the computer screen and see JavaScript."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 30.759999999999998,
+    "end": 32.24,
+    "text": " We will install Node.js."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 32.24,
+    "end": 33.44,
+    "text": " It's going to be fun."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 33.44,
+    "end": 34.44,
+    "text": " Let's roll the intro."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 43.44,
+    "end": 47.239999999999995,
+    "text": " So guys, as you can see, I have come to my computer screen."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 47.239999999999995,
+    "end": 53.36,
+    "text": " I am going to open a folder named video54 in VS Code."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 53.36,
+    "end": 54.84,
+    "text": " It's going to be fun here"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 54.84,
+    "end": 58.120000000000005,
+    "text": " because we are using JavaScript"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 58.879999999999995,
+    "end": 61.879999999999995,
+    "text": " and we are taking a transition towards a full stack."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 61.879999999999995,
+    "end": 64.88,
+    "text": " First of all, I will give you a boilerplate template"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 64.88,
+    "end": 68.6,
+    "text": " and I will write JavaScript introduction here"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 68.6,
+    "end": 70.8,
+    "text": " and I will tell you what JavaScript is."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 70.8,
+    "end": 72.47999999999999,
+    "text": " Let's say we have a website here"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 72.47999999999999,
+    "end": 74.8,
+    "text": " and I click on this website somewhere"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 74.8,
+    "end": 77.8,
+    "text": " and I want to see an alert box when I click on it."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 77.8,
+    "end": 78.6,
+    "text": " How will we do that?"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 78.6,
+    "end": 80.4,
+    "text": " We will do that with the help of JavaScript."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 80.4,
+    "end": 82.52,
+    "text": " I made this website for you guys,"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 82.52,
+    "end": 83.44,
+    "text": " netflix.com."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 83.44,
+    "end": 85.08,
+    "text": " In fact, I will open it once and show it."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 85.08,
+    "end": 86.47999999999999,
+    "text": " We will revisit it"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 86.48,
+    "end": 88.16000000000001,
+    "text": " and talk about it."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 88.16000000000001,
+    "end": 89.72,
+    "text": " If I open it with code,"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 89.72,
+    "end": 92.44,
+    "text": " then this folder will open in VS Code"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 92.44,
+    "end": 94.64,
+    "text": " and if I preview index.html,"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 94.64,
+    "end": 96.56,
+    "text": " then you can see it like this."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 96.56,
+    "end": 98.04,
+    "text": " But there are some things missing here."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 98.04,
+    "end": 99.28,
+    "text": " Like if I click on this button,"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 99.28,
+    "end": 99.92,
+    "text": " then nothing is happening."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 99.92,
+    "end": 101.88000000000001,
+    "text": " I would like to put my email address here,"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 101.88000000000001,
+    "end": 104.2,
+    "text": " then this form will be submitted by clicking on start."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 104.2,
+    "end": 106.32000000000001,
+    "text": " This kind of work is done with JavaScript."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 106.32000000000001,
+    "end": 107.56,
+    "text": " We have done the clone,"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 107.56,
+    "end": 108.76,
+    "text": " we have done the design wise,"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 108.76,
+    "end": 110.48,
+    "text": " everything is completely chipped."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 110.48,
+    "end": 111.84,
+    "text": " The website is responsive too,"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 111.84,
+    "end": 114.60000000000001,
+    "text": " but we could not add interactivity to it."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 114.60000000000001,
+    "end": 116.08000000000001,
+    "text": " And where will interactivity come from?"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 116.08,
+    "end": 118.76,
+    "text": " Interactivity will come with the help of JavaScript."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 118.76,
+    "end": 121.56,
+    "text": " So what kind of interactivity does JavaScript give you?"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 121.56,
+    "end": 123.32,
+    "text": " JavaScript gives us"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 123.32,
+    "end": 124.52,
+    "text": " all kinds of interactivity."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 124.52,
+    "end": 126.44,
+    "text": " Like you guys would like to click on the button"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 126.44,
+    "end": 127.96,
+    "text": " and submit a form, that will also happen."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 127.96,
+    "end": 129.16,
+    "text": " If you guys want to"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 129.16,
+    "end": 130.32,
+    "text": " click somewhere,"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 130.32,
+    "end": 131.72,
+    "text": " then a user will see the prompt,"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 131.72,
+    "end": 132.28,
+    "text": " that will also happen."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 132.28,
+    "end": 134.16,
+    "text": " If you want to click somewhere"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 134.16,
+    "end": 135.36,
+    "text": " and open another page,"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 135.36,
+    "end": 136.16,
+    "text": " that will also happen."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 136.16,
+    "end": 136.96,
+    "text": " Everything will happen."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 136.96,
+    "end": 139.0,
+    "text": " So all these things are done by JavaScript."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 139.0,
+    "end": 140.8,
+    "text": " To use JavaScript,"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 140.8,
+    "end": 142.28,
+    "text": " if I want to use JavaScript"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 142.28,
+    "end": 143.24,
+    "text": " in my computer"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 143.24,
+    "end": 144.28,
+    "text": " for learning purpose,"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 144.28,
+    "end": 145.36,
+    "text": " I have two ways."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 145.36,
+    "end": 146.64000000000001,
+    "text": " One is that I"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 146.64000000000001,
+    "end": 147.8,
+    "text": " use it on the front end"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 147.8,
+    "end": 149.24,
+    "text": " and the other is that I use it on the back end."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 149.24,
+    "end": 150.96,
+    "text": " I told you guys about front end and back end"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 150.96,
+    "end": 152.52,
+    "text": " in my very first video."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 152.52,
+    "end": 154.16000000000003,
+    "text": " In which I told you guys that"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 154.16000000000003,
+    "end": 156.0,
+    "text": " there is a client, which is us."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 156.0,
+    "end": 157.8,
+    "text": " And this client asks Google Chrome"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 157.8,
+    "end": 159.28,
+    "text": " to bring this website to me."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 159.28,
+    "end": 161.44000000000003,
+    "text": " And this website reaches out to the server."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 161.44000000000003,
+    "end": 163.0,
+    "text": " And by reaching out to the server,"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 163.0,
+    "end": 164.48000000000002,
+    "text": " the server gives back the response,"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 164.48000000000002,
+    "end": 166.88000000000002,
+    "text": " which is given back to the client."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 166.88000000000002,
+    "end": 168.64000000000001,
+    "text": " So this computing on the server"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 168.64000000000001,
+    "end": 169.84,
+    "text": " can also be done through JavaScript."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 169.84,
+    "end": 171.72000000000003,
+    "text": " And for that, we will install NodeJS."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 171.72000000000003,
+    "end": 172.96,
+    "text": " But if we want"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 172.96,
+    "end": 174.52,
+    "text": " that whatever we are doing,"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 174.52,
+    "end": 176.52,
+    "text": " it should be done here in our browser."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 176.52,
+    "end": 178.52,
+    "text": " That means we don't have to go anywhere."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 178.52,
+    "end": 180.52,
+    "text": " So for that, the JavaScript code"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 180.52,
+    "end": 181.4,
+    "text": " will be written here too."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 181.4,
+    "end": 182.16000000000003,
+    "text": " Let me explain"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 182.16000000000003,
+    "end": 183.16000000000003,
+    "text": " what is the difference between the two."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 183.16000000000003,
+    "end": 184.32000000000002,
+    "text": " If you don't understand."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 184.32000000000002,
+    "end": 186.52,
+    "text": " Suppose I have a very simple website."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 186.52,
+    "end": 188.52,
+    "text": " And I write here div.box."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 188.52,
+    "end": 190.24,
+    "text": " By the way, there is no need to write div.box."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 190.24,
+    "end": 191.36,
+    "text": " I can only write box."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 191.36,
+    "end": 192.44,
+    "text": " But I have become used to it."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 192.44,
+    "end": 194.04000000000002,
+    "text": " I write div.box only."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 194.04000000000002,
+    "end": 195.12,
+    "text": " But I am telling you,"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 195.12,
+    "end": 196.72,
+    "text": " if you write only dot box, then div will come."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 196.72,
+    "end": 197.88,
+    "text": " And if I write here,"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 197.88,
+    "end": 199.20000000000002,
+    "text": " Hey, I am a box."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 199.20000000000002,
+    "end": 200.88,
+    "text": " So I can style this box."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 200.88,
+    "end": 202.04000000000002,
+    "text": " I won't even show you that."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 202.04000000000002,
+    "end": 203.08,
+    "text": " Because we have done this"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 203.08,
+    "end": 205.08,
+    "text": " from the last 50-52 videos."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 205.08,
+    "end": 207.08,
+    "text": " So now I will tell you about JavaScript."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 207.08,
+    "end": 209.08,
+    "text": " Now suppose I have a button here."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 209.08,
+    "end": 211.08,
+    "text": " And I write here"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 211.08,
+    "end": 212.08,
+    "text": " submit."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 212.08,
+    "end": 215.08,
+    "text": " And I want to add a script here."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 215.08,
+    "end": 217.08,
+    "text": " So I will just add a script"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 217.08,
+    "end": 219.08,
+    "text": " before closing body tag."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 219.08,
+    "end": 221.08,
+    "text": " And what I will do in this script"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 221.08,
+    "end": 223.08,
+    "text": " is I will write alert"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 223.08,
+    "end": 225.08,
+    "text": " and I will write hello world."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 225.08,
+    "end": 226.08,
+    "text": " Okay."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 226.08,
+    "end": 227.08,
+    "text": " And I can write my JavaScript here."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 227.08,
+    "end": 229.08,
+    "text": " When I write alert hello world,"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 229.08,
+    "end": 230.08,
+    "text": " then what will happen is"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 230.08,
+    "end": 231.08,
+    "text": " I will get to see this kind of alert."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 231.08,
+    "end": 232.08,
+    "text": " You are seeing."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 232.08,
+    "end": 234.08,
+    "text": " Here I should see hello world."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 234.08,
+    "end": 236.08,
+    "text": " Now see, I will reload it."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 236.08,
+    "end": 237.08,
+    "text": " I saw hello world."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 237.08,
+    "end": 239.08,
+    "text": " So I will be able to see alert hello world"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 239.08,
+    "end": 240.08,
+    "text": " whenever I reload it."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 240.08,
+    "end": 242.08,
+    "text": " See, I saw this hello world."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 242.08,
+    "end": 243.08,
+    "text": " If I do OK, then it will be dismissed."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 243.08,
+    "end": 245.08,
+    "text": " So JavaScript works like this"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 245.08,
+    "end": 246.08,
+    "text": " in the front end."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 246.08,
+    "end": 247.08,
+    "text": " But we can also use JavaScript"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 247.08,
+    "end": 248.08,
+    "text": " in the back end."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 248.08,
+    "end": 250.08,
+    "text": " For example, we can use JavaScript"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 250.08,
+    "end": 253.08,
+    "text": " to run some queries on the server side."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 253.08,
+    "end": 255.08,
+    "text": " Which we will do through MongoDB."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 255.08,
+    "end": 256.08000000000004,
+    "text": " So we will see all those things."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 256.08000000000004,
+    "end": 257.08000000000004,
+    "text": " But I just want to tell you"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 257.08000000000004,
+    "end": 259.08000000000004,
+    "text": " how front end JavaScript looks."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 259.08,
+    "end": 260.08,
+    "text": " JavaScript is written primarily"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 260.08,
+    "end": 262.08,
+    "text": " in two ways in the front end."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 262.08,
+    "end": 264.08,
+    "text": " One is you put the script tag here."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 264.08,
+    "end": 266.08,
+    "text": " Like we saw in style."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 266.08,
+    "end": 267.08,
+    "text": " We had to put CSS."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 267.08,
+    "end": 269.08,
+    "text": " We put style tag here."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 269.08,
+    "end": 270.08,
+    "text": " The second way is"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 270.08,
+    "end": 271.08,
+    "text": " I make a JS."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 271.08,
+    "end": 272.08,
+    "text": " Script.js."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 272.08,
+    "end": 274.08,
+    "text": " And then I put all the content"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 274.08,
+    "end": 276.08,
+    "text": " of the script in it."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 276.08,
+    "end": 278.08,
+    "text": " And after this,"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 278.08,
+    "end": 280.08,
+    "text": " I put backspace like this."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 280.08,
+    "end": 282.08,
+    "text": " Now you tell me one thing."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 282.08,
+    "end": 284.08,
+    "text": " Will I refresh it after OK?"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 284.08,
+    "end": 287.08,
+    "text": " Will I see the alert book or not?"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 287.08,
+    "end": 289.08,
+    "text": " You write in the comment section below."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 289.08,
+    "end": 291.08,
+    "text": " I am waiting for your comments."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 291.08,
+    "end": 292.08,
+    "text": " If you write,"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 292.08,
+    "end": 293.08,
+    "text": " then it's a very good thing."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 293.08,
+    "end": 295.08,
+    "text": " I will reload and show you."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 295.08,
+    "end": 296.08,
+    "text": " It will not be visible."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 296.08,
+    "end": 297.08,
+    "text": " And it will not be visible"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 297.08,
+    "end": 299.08,
+    "text": " because I have removed the script tag from here."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 299.08,
+    "end": 301.08,
+    "text": " And this script has no meaning."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 301.08,
+    "end": 303.08,
+    "text": " I did not link my HTML with JavaScript."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 303.08,
+    "end": 305.08,
+    "text": " I have to link it successfully"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 305.08,
+    "end": 307.08,
+    "text": " with JavaScript."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 307.08,
+    "end": 309.08,
+    "text": " Let me link it and show you"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 309.08,
+    "end": 310.08,
+    "text": " how the linking will be."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 310.08,
+    "end": 313.08,
+    "text": " So the way you link CSS"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 313.08,
+    "end": 314.08,
+    "text": " to JavaScript."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 314.08,
+    "end": 316.08,
+    "text": " You write script colon src"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 316.08,
+    "end": 318.08,
+    "text": " and tell me the address of this JavaScript."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 318.08,
+    "end": 320.08,
+    "text": " Which is script.js."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 320.08,
+    "end": 322.08,
+    "text": " Will it be visible or not?"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 322.08,
+    "end": 324.08,
+    "text": " The answer is yes, it will be visible."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 324.08,
+    "end": 325.08,
+    "text": " Now I will reload."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 325.08,
+    "end": 327.08,
+    "text": " So I can see the hello world here."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 327.08,
+    "end": 328.08,
+    "text": " So JavaScript,"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 328.08,
+    "end": 330.08,
+    "text": " we will write it here during practice."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 330.08,
+    "end": 332.08,
+    "text": " Small JavaScript will be written here."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 332.08,
+    "end": 334.08,
+    "text": " But if we are planning a big script,"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 334.08,
+    "end": 336.08,
+    "text": " like suppose we have a Netflix clone."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 336.08,
+    "end": 338.08,
+    "text": " We are saying that our Netflix clone"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 338.08,
+    "end": 340.08,
+    "text": " I want to click on this button"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 340.08,
+    "end": 341.08,
+    "text": " and it happens."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 341.08,
+    "end": 342.08,
+    "text": " If I don't write anything here,"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 342.08,
+    "end": 344.08,
+    "text": " then it shows an error here."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 344.08,
+    "end": 345.08,
+    "text": " Email address is not valid."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 345.08,
+    "end": 347.08,
+    "text": " If I have to do such things,"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 347.08,
+    "end": 349.08,
+    "text": " that if this email address"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 349.08,
+    "end": 351.08,
+    "text": " contains or does not contain"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 351.08,
+    "end": 352.08,
+    "text": " an at the rate sign,"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 352.08,
+    "end": 354.08,
+    "text": " I will write invalid email address."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 354.08,
+    "end": 356.08,
+    "text": " So all these things are done"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 356.08,
+    "end": 357.08,
+    "text": " with JavaScript."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 357.08,
+    "end": 358.08,
+    "text": " On the front end."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 358.08,
+    "end": 360.08,
+    "text": " But JavaScript is not only this."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 360.08,
+    "end": 362.08,
+    "text": " By running on the backend,"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 362.08,
+    "end": 364.08,
+    "text": " we can make the whole JavaScript backend."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 364.08,
+    "end": 366.08,
+    "text": " And you can do server side scripting."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 366.08,
+    "end": 368.08,
+    "text": " That is, you can run queries on the server."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 368.08,
+    "end": 370.08,
+    "text": " You can connect with the database."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 370.08,
+    "end": 372.08,
+    "text": " You can pull data from there and send it to the client."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 372.08,
+    "end": 374.08,
+    "text": " You can do all these things with JavaScript."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 374.08,
+    "end": 376.08,
+    "text": " So the role of JavaScript is very good."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 376.08,
+    "end": 378.08,
+    "text": " And I will also clear you that"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 378.08,
+    "end": 380.08,
+    "text": " the modern JavaScript is very powerful."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 380.08,
+    "end": 382.08,
+    "text": " Because we have very good functions."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 382.08,
+    "end": 384.08,
+    "text": " Like map, filter, reduce."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 384.08,
+    "end": 386.08,
+    "text": " In modern JavaScript,"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 386.08,
+    "end": 388.08,
+    "text": " things are made so easy that"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 388.08,
+    "end": 390.08,
+    "text": " if you use them, you can do scripting very easily."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 390.08,
+    "end": 392.08,
+    "text": " And you will also enjoy writing your code."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 392.08,
+    "end": 394.08,
+    "text": " So many things can be achieved"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 394.08,
+    "end": 395.08,
+    "text": " only with JavaScript."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 395.08,
+    "end": 396.08,
+    "text": " For example, we talked here"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 396.08,
+    "end": 397.08,
+    "text": " by clicking on the plus."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 397.08,
+    "end": 398.08,
+    "text": " Our doesn't open."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 398.08,
+    "end": 399.08,
+    "text": " Their opens."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 399.08,
+    "end": 400.08,
+    "text": " See by clicking on the plus."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 400.08,
+    "end": 401.08,
+    "text": " I will click on the plus."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 401.08,
+    "end": 402.08,
+    "text": " Their opens."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 402.08,
+    "end": 403.08,
+    "text": " See, it is converted to cross."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 403.08,
+    "end": 404.08,
+    "text": " So we could also do this."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 404.08,
+    "end": 406.08,
+    "text": " If we click on the plus,"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 406.08,
+    "end": 407.08,
+    "text": " then its height increases."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 407.08,
+    "end": 409.08,
+    "text": " And we could already keep this content in it."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 409.08,
+    "end": 411.08,
+    "text": " So we can do this kind of work."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 411.08,
+    "end": 413.08,
+    "text": " I have told you about the alert."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 413.08,
+    "end": 414.08,
+    "text": " After this, two more things are left."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 414.08,
+    "end": 416.08,
+    "text": " One is console.log."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 416.08,
+    "end": 418.08,
+    "text": " It also has a very important use case."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 418.08,
+    "end": 420.08,
+    "text": " I will tell you about this."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 420.08,
+    "end": 421.08,
+    "text": " By the way, along with console.log,"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 421.08,
+    "end": 423.08,
+    "text": " we also have console.error."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 423.08,
+    "end": 424.08,
+    "text": " We also have console.warning."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 424.08,
+    "end": 427.08,
+    "text": " But console.log is among the most used."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 427.08,
+    "end": 429.08,
+    "text": " Hey, I am console."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 429.08,
+    "end": 431.08,
+    "text": " If I put any message like this"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 431.08,
+    "end": 433.08,
+    "text": " or I write that"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 433.08,
+    "end": 435.08,
+    "text": " code is running."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 435.08,
+    "end": 436.08,
+    "text": " Or triple dot."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 436.08,
+    "end": 438.08,
+    "text": " Then it will be logged in the console."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 438.08,
+    "end": 440.08,
+    "text": " So if I reload this site and show you"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 440.08,
+    "end": 441.08,
+    "text": " like this."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 441.08,
+    "end": 443.08,
+    "text": " This is my JavaScript introduction site."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 443.08,
+    "end": 445.08,
+    "text": " If I reload, then one thing will be seen here."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 445.08,
+    "end": 447.08,
+    "text": " Because I have put an alert."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 447.08,
+    "end": 449.08,
+    "text": " Then you will click on inspect and see the console."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 449.08,
+    "end": 451.08,
+    "text": " If your console is coming up,"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 451.08,
+    "end": 453.08,
+    "text": " then it comes to the side by default in Chrome."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 453.08,
+    "end": 454.08,
+    "text": " It comes like this."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 454.08,
+    "end": 455.08,
+    "text": " You can change its side."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 455.08,
+    "end": 456.08,
+    "text": " It comes here by default."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 456.08,
+    "end": 458.08,
+    "text": " If you want to change its position,"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 458.08,
+    "end": 459.08,
+    "text": " I prefer to keep it down."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 459.08,
+    "end": 460.08,
+    "text": " You can also take it out."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 460.08,
+    "end": 461.08,
+    "text": " If you have two monitors,"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 461.08,
+    "end": 462.08,
+    "text": " then you can undock it and take it out"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 462.08,
+    "end": 464.08,
+    "text": " in a separate window and take it to another monitor."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 464.08,
+    "end": 465.08,
+    "text": " You can do this too."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 465.08,
+    "end": 467.08,
+    "text": " I do this too."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 467.08,
+    "end": 468.08,
+    "text": " And if I have one monitor,"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 468.08,
+    "end": 469.08,
+    "text": " then I keep it down."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 469.08,
+    "end": 471.08,
+    "text": " So that I can see."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 471.08,
+    "end": 473.08,
+    "text": " Then you can see the responsiveness from here."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 473.08,
+    "end": 476.08,
+    "text": " How is your site looking when it is responsive?"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 476.08,
+    "end": 478.08,
+    "text": " Like I showed you in Netflix clone."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 478.08,
+    "end": 480.08,
+    "text": " And how it looks on different devices"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 480.08,
+    "end": 481.08,
+    "text": " along with it."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 481.08,
+    "end": 482.08,
+    "text": " But I have already told you that."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 482.08,
+    "end": 484.08,
+    "text": " You see here by writing console.log"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 484.08,
+    "end": 485.08,
+    "text": " code is running."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 485.08,
+    "end": 486.08,
+    "text": " We are getting to see here."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 486.08,
+    "end": 488.08,
+    "text": " Which means whatever we write in the console,"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 488.08,
+    "end": 489.08,
+    "text": " we will see here."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 489.08,
+    "end": 491.08,
+    "text": " If I put two or three more here."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 491.08,
+    "end": 493.08,
+    "text": " Code is also running."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 493.08,
+    "end": 495.08,
+    "text": " Code is looking like a wow."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 495.08,
+    "end": 496.08,
+    "text": " Okay."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 496.08,
+    "end": 498.08,
+    "text": " Assume I write it like this."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 498.08,
+    "end": 499.08,
+    "text": " Whatever I am writing is random."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 499.08,
+    "end": 500.08,
+    "text": " Okay."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 500.08,
+    "end": 501.08,
+    "text": " So now see, I will reload it."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 501.08,
+    "end": 502.08,
+    "text": " So I did okay."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 502.08,
+    "end": 503.08,
+    "text": " Code is running."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 503.08,
+    "end": 504.08,
+    "text": " Code is also running."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 504.08,
+    "end": 505.08,
+    "text": " Code is running like a wow."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 505.08,
+    "end": 506.08,
+    "text": " So you can see"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 506.08,
+    "end": 508.08,
+    "text": " how far the execution in your script has reached."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 508.08,
+    "end": 510.08,
+    "text": " All these things can be done with console.log."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 510.08,
+    "end": 512.0799999999999,
+    "text": " Which makes debugging very easy."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 512.0799999999999,
+    "end": 514.0799999999999,
+    "text": " Especially when you are starting out with JavaScript."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 514.08,
+    "end": 516.08,
+    "text": " So this is console.log."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 516.08,
+    "end": 517.08,
+    "text": " After this we have prompt."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 517.08,
+    "end": 519.08,
+    "text": " Now what is prompt?"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 519.08,
+    "end": 521.08,
+    "text": " I will tell you about variables later."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 521.08,
+    "end": 523.08,
+    "text": " But you guys use var keyword and make variables."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 523.08,
+    "end": 525.08,
+    "text": " Later I will tell you let, const."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 525.08,
+    "end": 527.08,
+    "text": " Why should we use let?"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 527.08,
+    "end": 529.08,
+    "text": " But now you understand that I want to prompt."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 529.08,
+    "end": 531.08,
+    "text": " I want to write here"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 531.08,
+    "end": 532.08,
+    "text": " that"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 532.08,
+    "end": 534.08,
+    "text": " enter your number."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 534.08,
+    "end": 535.08,
+    "text": " Okay."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 535.08,
+    "end": 536.08,
+    "text": " Assume I want to write this."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 536.08,
+    "end": 537.08,
+    "text": " So what will happen?"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 537.08,
+    "end": 539.08,
+    "text": " If I reload this."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 539.08,
+    "end": 540.08,
+    "text": " So you see the hello word came."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 540.08,
+    "end": 541.08,
+    "text": " Then it is saying enter your number."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 541.08,
+    "end": 543.08,
+    "text": " Then I will write 34 and"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 543.08,
+    "end": 544.08,
+    "text": " if I write and ok then"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 544.08,
+    "end": 545.08,
+    "text": " 34 will come in A."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 545.08,
+    "end": 547.08,
+    "text": " So if I say something like this."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 547.08,
+    "end": 549.08,
+    "text": " After this console.log"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 549.08,
+    "end": 551.08,
+    "text": " and write."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 551.08,
+    "end": 552.08,
+    "text": " And I will tell you one more thing."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 552.08,
+    "end": 554.08,
+    "text": " You guys don't get overwhelmed."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 554.08,
+    "end": 556.08,
+    "text": " Your number is"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 556.08,
+    "end": 558.08,
+    "text": " and I will write here plus A."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 558.08,
+    "end": 560.08,
+    "text": " So your number will come here."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 560.08,
+    "end": 561.08,
+    "text": " Don't get overwhelmed."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 561.08,
+    "end": 562.08,
+    "text": " I just want to show you that"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 562.08,
+    "end": 563.08,
+    "text": " if you put any number here."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 563.08,
+    "end": 565.08,
+    "text": " Then it will come in the console."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 565.08,
+    "end": 566.08,
+    "text": " I will reload this."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 566.08,
+    "end": 567.08,
+    "text": " When I changed it."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 567.08,
+    "end": 568.08,
+    "text": " After that I did this."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 568.08,
+    "end": 569.08,
+    "text": " Assume I write a number."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 569.08,
+    "end": 570.08,
+    "text": " Now I will ok."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 570.08,
+    "end": 572.08,
+    "text": " So here your number is 5656."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 572.08,
+    "end": 574.08,
+    "text": " So this way you can use javascript."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 574.08,
+    "end": 576.08,
+    "text": " So this is our prompt."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 576.08,
+    "end": 577.08,
+    "text": " After this it is confirmed."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 577.08,
+    "end": 579.08,
+    "text": " Which you guys can use."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 579.08,
+    "end": 581.08,
+    "text": " If I write here where is true."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 581.08,
+    "end": 583.08,
+    "text": " And I write here."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 583.08,
+    "end": 585.08,
+    "text": " If prompt."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 585.08,
+    "end": 588.08,
+    "text": " Are you sure you want to leave this page?"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 588.08,
+    "end": 589.08,
+    "text": " Okay."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 589.08,
+    "end": 591.08,
+    "text": " And burn your computer."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 591.08,
+    "end": 592.08,
+    "text": " Okay."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 592.08,
+    "end": 593.08,
+    "text": " I will blast it."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 593.08,
+    "end": 595.08,
+    "text": " So if you guys here."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 595.08,
+    "end": 596.08,
+    "text": " This happens."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 596.08,
+    "end": 597.08,
+    "text": " Then I can do this."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 597.08,
+    "end": 599.08,
+    "text": " Is true."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 599.08,
+    "end": 600.08,
+    "text": " And I write."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 600.08,
+    "end": 601.08,
+    "text": " Blasting your computer."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 601.08,
+    "end": 602.08,
+    "text": " So I can do this kind of work."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 602.08,
+    "end": 604.08,
+    "text": " Although I will tell you all this."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 604.08,
+    "end": 606.08,
+    "text": " I am just giving you a demo."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 606.08,
+    "end": 607.08,
+    "text": " What can be done."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 607.08,
+    "end": 608.08,
+    "text": " You guys know."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 608.08,
+    "end": 611.08,
+    "text": " Computer is blasting."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 611.08,
+    "end": 612.08,
+    "text": " And after this."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 612.08,
+    "end": 613.08,
+    "text": " If it is not true."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 613.08,
+    "end": 614.08,
+    "text": " Means it went to else."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 614.08,
+    "end": 615.08,
+    "text": " So what can I do."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 615.08,
+    "end": 616.08,
+    "text": " By copying it."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 616.08,
+    "end": 617.08,
+    "text": " I can put it here."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 617.08,
+    "end": 618.08,
+    "text": " Computer is not blasting."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 618.08,
+    "end": 619.08,
+    "text": " Okay."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 619.08,
+    "end": 620.08,
+    "text": " So if I reload this."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 620.08,
+    "end": 621.08,
+    "text": " So first our alert came."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 621.08,
+    "end": 622.08,
+    "text": " Hello world."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 622.08,
+    "end": 623.08,
+    "text": " Which was written here."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 623.08,
+    "end": 624.08,
+    "text": " This run."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 624.08,
+    "end": 625.08,
+    "text": " After this I will see 3 console logs."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 625.08,
+    "end": 626.08,
+    "text": " This will run after that."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 626.08,
+    "end": 627.08,
+    "text": " So if I do ok."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 627.08,
+    "end": 628.08,
+    "text": " So I saw 3 console logs."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 628.08,
+    "end": 629.08,
+    "text": " And it is asking me the number."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 629.08,
+    "end": 630.08,
+    "text": " Assume I write here."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 630.08,
+    "end": 631.08,
+    "text": " I will put 420 in the number."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 631.08,
+    "end": 632.08,
+    "text": " Okay."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 632.08,
+    "end": 633.08,
+    "text": " And I will do ok."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 633.08,
+    "end": 634.08,
+    "text": " So you see."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 634.08,
+    "end": 635.08,
+    "text": " As soon as I wrote 420."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 635.08,
+    "end": 636.08,
+    "text": " It is asking me."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 636.08,
+    "end": 637.08,
+    "text": " Are you sure you want to leave this computer."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 637.08,
+    "end": 638.08,
+    "text": " And blast your computer."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 638.08,
+    "end": 639.08,
+    "text": " Okay."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 639.08,
+    "end": 640.08,
+    "text": " I used the prompt by mistake."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 640.08,
+    "end": 641.08,
+    "text": " I should have done."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 641.08,
+    "end": 642.08,
+    "text": " Confirm."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 642.08,
+    "end": 643.08,
+    "text": " I am sorry about that."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 643.08,
+    "end": 644.08,
+    "text": " So it had to be confirmed."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 644.08,
+    "end": 645.08,
+    "text": " I will do it again quickly."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 645.08,
+    "end": 646.08,
+    "text": " And I will reload."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 646.08,
+    "end": 647.08,
+    "text": " And you see."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 647.08,
+    "end": 648.08,
+    "text": " I did this."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 648.08,
+    "end": 649.08,
+    "text": " And here I put 54 again."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 649.08,
+    "end": 650.08,
+    "text": " A number."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 650.08,
+    "end": 651.08,
+    "text": " Are you sure you want to leave this page."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 651.08,
+    "end": 652.08,
+    "text": " And blast your computer."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 652.08,
+    "end": 653.08,
+    "text": " I will do yes."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 653.08,
+    "end": 654.08,
+    "text": " If I do ok."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 654.08,
+    "end": 655.08,
+    "text": " It will not blast."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 655.08,
+    "end": 656.08,
+    "text": " Do not worry."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 656.08,
+    "end": 657.08,
+    "text": " If someone thinks."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 657.08,
+    "end": 658.08,
+    "text": " Computer will blast."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 658.08,
+    "end": 659.08,
+    "text": " No brother."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 659.08,
+    "end": 660.08,
+    "text": " I was kidding."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 660.08,
+    "end": 661.08,
+    "text": " It was editing."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 661.08,
+    "end": 662.08,
+    "text": " Okay."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 662.08,
+    "end": 663.08,
+    "text": " The computer is not blasting."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 663.08,
+    "end": 664.08,
+    "text": " So here."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 664.08,
+    "end": 665.08,
+    "text": " Your number is 54."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 665.08,
+    "end": 666.08,
+    "text": " It came."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 666.08,
+    "end": 667.08,
+    "text": " Okay."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 667.08,
+    "end": 668.08,
+    "text": " And the computer is blasting."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 668.08,
+    "end": 669.08,
+    "text": " It came."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 669.08,
+    "end": 670.08,
+    "text": " What would have happened."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 670.08,
+    "end": 671.08,
+    "text": " If I would have done no here."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 671.08,
+    "end": 672.08,
+    "text": " The blasting computer part."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 672.08,
+    "end": 673.08,
+    "text": " So if I would have said cancel."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 673.08,
+    "end": 674.08,
+    "text": " So this."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 674.08,
+    "end": 675.08,
+    "text": " Your computer is not blasting."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 675.08,
+    "end": 676.08,
+    "text": " It is coming."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 676.08,
+    "end": 677.08,
+    "text": " Okay."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 677.08,
+    "end": 678.08,
+    "text": " So this time it did not blast."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 678.08,
+    "end": 679.08,
+    "text": " So."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 679.08,
+    "end": 680.08,
+    "text": " I just wrote it like this."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 680.08,
+    "end": 681.08,
+    "text": " Blasting."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 681.08,
+    "end": 682.08,
+    "text": " Okay."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 682.08,
+    "end": 683.08,
+    "text": " You can use if and else statements like this."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 683.08,
+    "end": 684.08,
+    "text": " So."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 684.08,
+    "end": 685.08,
+    "text": " I just wanted to tell you."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 685.08,
+    "end": 686.08,
+    "text": " That."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 686.08,
+    "end": 687.08,
+    "text": " If you want to leave this."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 687.08,
+    "end": 688.08,
+    "text": " Then you can do."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 688.08,
+    "end": 689.08,
+    "text": " So I just wanted to tell you."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 689.08,
+    "end": 690.08,
+    "text": " That what is the capability of JavaScript."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 690.08,
+    "end": 691.08,
+    "text": " What are the things."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 691.08,
+    "end": 692.08,
+    "text": " What are the things."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 692.08,
+    "end": 693.08,
+    "text": " And we will do it."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 693.08,
+    "end": 694.08,
+    "text": " And our goal will be."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 694.08,
+    "end": 695.08,
+    "text": " That we."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 695.08,
+    "end": 696.08,
+    "text": " On the front end."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 696.08,
+    "end": 697.08,
+    "text": " We will be able to use JavaScript so much."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 697.08,
+    "end": 698.08,
+    "text": " That we can manipulate buttons."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 698.08,
+    "end": 699.08,
+    "text": " Can play with DOM."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 699.08,
+    "end": 700.08,
+    "text": " With ID."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 700.08,
+    "end": 701.08,
+    "text": " With class."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 701.08,
+    "end": 702.08,
+    "text": " With query selector."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 702.08,
+    "end": 703.08,
+    "text": " What is all this."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 703.08,
+    "end": 704.08,
+    "text": " I will tell you."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 704.08,
+    "end": 705.08,
+    "text": " But the goal will be."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 705.08,
+    "end": 706.08,
+    "text": " That we can make interactive websites."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 706.08,
+    "end": 707.08,
+    "text": " And my goal about this video."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 707.08,
+    "end": 708.08,
+    "text": " Is that."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 708.08,
+    "end": 709.08,
+    "text": " You guys see it once."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 709.08,
+    "end": 710.08,
+    "text": " About this course."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 710.08,
+    "end": 711.08,
+    "text": " In fact, the goal is."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 711.08,
+    "end": 712.08,
+    "text": " That you see this course once."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 712.08,
+    "end": 713.08,
+    "text": " So you get ready for the job."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 713.08,
+    "end": 714.08,
+    "text": " That I can make anything now."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 714.08,
+    "end": 715.08,
+    "text": " I can show."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 715.08,
+    "end": 716.08,
+    "text": " I can show."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 716.08,
+    "end": 717.08,
+    "text": " I can show."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 718.08,
+    "end": 719.08,
+    "text": " I can show."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 719.08,
+    "end": 720.08,
+    "text": " Like I made."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 720.08,
+    "end": 721.08,
+    "text": " Netflix's clone."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 721.08,
+    "end": 722.08,
+    "text": " So smoothly."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 722.08,
+    "end": 723.08,
+    "text": " I made it for you."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 723.08,
+    "end": 724.08,
+    "text": " You can also make any website."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 724.08,
+    "end": 725.08,
+    "text": " Now if you guys are having fun."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 725.08,
+    "end": 726.08,
+    "text": " Then I will request you."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 726.08,
+    "end": 727.08,
+    "text": " Like this video."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 727.08,
+    "end": 728.08,
+    "text": " And write I am excited."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 728.08,
+    "end": 729.08,
+    "text": " In the comment section below."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 729.08,
+    "end": 730.08,
+    "text": " Because very less people."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 730.08,
+    "end": 731.08,
+    "text": " Are watching this video."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 731.08,
+    "end": 732.08,
+    "text": " And if you will write."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 732.08,
+    "end": 733.08,
+    "text": " And write I am excited."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 733.08,
+    "end": 734.08,
+    "text": " So all the students."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 734.08,
+    "end": 735.08,
+    "text": " Are watching this course."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 735.08,
+    "end": 736.08,
+    "text": " I will get two way."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 736.08,
+    "end": 737.08,
+    "text": " Interaction with them."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 737.08,
+    "end": 738.08,
+    "text": " Because very few people."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 738.08,
+    "end": 739.08,
+    "text": " Are watching this video."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 739.08,
+    "end": 740.08,
+    "text": " The last videos."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 740.08,
+    "end": 741.08,
+    "text": " So you guys."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 741.08,
+    "end": 742.08,
+    "text": " In the comment section below."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 742.08,
+    "end": 743.08,
+    "text": " Write I am excited."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 743.08,
+    "end": 744.08,
+    "text": " And like the video."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 744.08,
+    "end": 745.08,
+    "text": " Now I will show you guys."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 745.08,
+    "end": 746.08,
+    "text": " By installing NodeJS."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 746.08,
+    "end": 747.08,
+    "text": " So write on Google."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 747.08,
+    "end": 753.0,
+    "text": " So you type in Google, NodeJS install and you will come to NodeJS website from where you can install NodeJS."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 753.0,
+    "end": 758.44,
+    "text": " So you download this Windows installer, if you have never used NodeJS in your life, then it will be downloaded."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 758.44,
+    "end": 762.44,
+    "text": " The latest version is 20, so you can update it if you have ever installed it before."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 762.44,
+    "end": 764.84,
+    "text": " Because we are going to use the latest version."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 764.84,
+    "end": 771.08,
+    "text": " So here you see, run it after this, the installer has been downloaded and as soon as it is run,"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 771.08,
+    "end": 777.0,
+    "text": " next, accept the license terms and install it like a game."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 777.0,
+    "end": 781.1600000000001,
+    "text": " Now here I will not install it automatically in necessary tools because it takes a lot of time."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 781.1600000000001,
+    "end": 786.36,
+    "text": " A lot of things get installed with this, but again I will not do this now and I will click next and install it."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 786.36,
+    "end": 792.6,
+    "text": " And as soon as I install it, you can see here that I will click yes and it is getting installed."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 792.6,
+    "end": 798.6800000000001,
+    "text": " And here you can see that I can finish it and as soon as I finish, my NodeJS will be installed."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 798.76,
+    "end": 804.5999999999999,
+    "text": " Now if you right click and open the terminal and write Node-version here,"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 804.5999999999999,
+    "end": 809.4,
+    "text": " then what will happen, you will enter Node-version, you have to type it and you should see version 20."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 809.4,
+    "end": 811.9599999999999,
+    "text": " If you are not seeing version 20, then update your Node."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 811.9599999999999,
+    "end": 813.9599999999999,
+    "text": " If you are using the old one, then update it."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 813.9599999999999,
+    "end": 817.0,
+    "text": " Because we are going to use the latest version of NodeJS."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 817.0,
+    "end": 819.64,
+    "text": " Now let me show you one more thing, what is NodeJS?"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 819.64,
+    "end": 823.88,
+    "text": " NodeJS is basically JavaScript's V8 engine which Chrome uses."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 823.88,
+    "end": 827.0799999999999,
+    "text": " Chrome uses JavaScript's V8 engine to run your script."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 827.4000000000001,
+    "end": 831.0,
+    "text": " And it was taken out and put in a C++ program by Randall."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 831.0,
+    "end": 840.0400000000001,
+    "text": " And I am not sure if I am pronouncing it correctly, but what Randall did was that he put it in a C++ program for JavaScript's runtime."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 840.0400000000001,
+    "end": 849.0,
+    "text": " And after that, what happened was a great thing that the use of JavaScript's powers was now being done in our computer and in our server."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 849.0,
+    "end": 854.44,
+    "text": " Now, the way I run Python program directly here, if you have used Python by any chance,"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 854.44,
+    "end": 859.72,
+    "text": " or if you have made any kind of C++ program and run it in your computer,"
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 859.72,
+    "end": 863.24,
+    "text": " then you can run JavaScript program with the help of Node."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 863.24,
+    "end": 864.28,
+    "text": " Let me show you."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 864.28,
+    "end": 872.04,
+    "text": " So this script.js, if I want to run it, I will take out my terminal from here and I will simply write Node and write script.js."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 872.04,
+    "end": 875.0,
+    "text": " But I want to warn you that this script will not work as it is."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 875.0,
+    "end": 878.2,
+    "text": " Because there are some elements in it that are available only in the browser."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 878.2,
+    "end": 881.48,
+    "text": " Like prompt, confirm, these are only available in the browser."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 881.48,
+    "end": 887.48,
+    "text": " So if I write Node and write script.js, then it will not work."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 887.48,
+    "end": 890.36,
+    "text": " You can see that it is saying that the term Node is not recognized."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 890.36,
+    "end": 892.36,
+    "text": " So I will restart it first."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 892.36,
+    "end": 894.36,
+    "text": " So let me restart it."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 894.36,
+    "end": 897.1600000000001,
+    "text": " Shift right click, open with code."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 897.1600000000001,
+    "end": 907.0,
+    "text": " Now when I write Node here and write script.js, Node script.js, then see it gave me an error."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 907.0,
+    "end": 909.0,
+    "text": " It is saying that I don't know what is this alert."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 909.0,
+    "end": 911.0,
+    "text": " Because alert is only available in the browser."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 911.0,
+    "end": 913.0,
+    "text": " So for this, I will make a new script."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 913.0,
+    "end": 915.0,
+    "text": " In the name of new.js."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 915.0,
+    "end": 917.0,
+    "text": " And I will put console logs in it."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 917.0,
+    "end": 919.0,
+    "text": " Not alert, I will put console logs only."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 919.0,
+    "end": 921.0,
+    "text": " And my first console log will be hello world."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 921.0,
+    "end": 923.0,
+    "text": " So I will write hello world here."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 923.0,
+    "end": 931.0,
+    "text": " So now if I write Node new.js here and hit enter, then you see all these things are printed."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 931.0,
+    "end": 939.0,
+    "text": " Means whatever work I was doing in my browser, now I can do all that work in script.js in my computer."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 939.0,
+    "end": 943.0,
+    "text": " Means I can practice JavaScript by running this Node through this JS script."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 943.0,
+    "end": 949.0,
+    "text": " You can use Node.js to write some programs like organizing some content of your folder."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 949.0,
+    "end": 953.0,
+    "text": " Making new folders, moving files from one folder to another."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 953.0,
+    "end": 955.0,
+    "text": " You can make such software."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 955.0,
+    "end": 957.0,
+    "text": " Or connecting to the internet and downloading a file."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 957.0,
+    "end": 961.0,
+    "text": " All these softwares can be made with the help of Node.js."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 961.0,
+    "end": 963.0,
+    "text": " Means you will write a JavaScript program and then run it from Node.js."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 963.0,
+    "end": 965.0,
+    "text": " And all these things are possible."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 965.0,
+    "end": 967.0,
+    "text": " So the possibilities of Node.js are endless."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 967.0,
+    "end": 973.0,
+    "text": " We will see how to make a website backend with the help of Node.js."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 973.0,
+    "end": 975.0,
+    "text": " So let me summarize this video quickly."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 975.0,
+    "end": 977.0,
+    "text": " First of all, you can use JavaScript in both backend and frontend."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 977.0,
+    "end": 981.0,
+    "text": " If you use it in backend, then you will use Node.js to run this program."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 981.0,
+    "end": 985.0,
+    "text": " If you run it in frontend, then you will make a script tag or script.js file."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 985.0,
+    "end": 987.0,
+    "text": " Which you will include in your HTML."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 987.0,
+    "end": 991.0,
+    "text": " Now the JavaScript that is running from Node.js and the JavaScript that is running in your browser."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 991.0,
+    "end": 993.0,
+    "text": " There is a lot of difference in that."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 993.0,
+    "end": 995.0,
+    "text": " Because you get some extra elements in the browser."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 995.0,
+    "end": 997.0,
+    "text": " Like prompt and confirm."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 997.0,
+    "end": 999.0,
+    "text": " Document.getElementById, window object."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 999.0,
+    "end": 1001.0,
+    "text": " Document object, about which we will talk."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1001.0,
+    "end": 1003.0,
+    "text": " You get all that."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1003.0,
+    "end": 1005.0,
+    "text": " You don't get it here."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1005.0,
+    "end": 1007.0,
+    "text": " But here you get some things that you don't get here."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1007.0,
+    "end": 1009.0,
+    "text": " Like you can read out the content of the file or folder."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1009.0,
+    "end": 1011.0,
+    "text": " You can print it."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1011.0,
+    "end": 1013.0,
+    "text": " You can also alter it."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1013.0,
+    "end": 1015.0,
+    "text": " So you can do all these things in Node.js programs."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1015.0,
+    "end": 1017.0,
+    "text": " In short, there is a very high similarity."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1017.0,
+    "end": 1019.0,
+    "text": " Both are JavaScript."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1019.0,
+    "end": 1021.0,
+    "text": " Both syntax are exactly the same."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1021.0,
+    "end": 1023.0,
+    "text": " Node.js only uses JavaScript in backend."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1023.0,
+    "end": 1025.0,
+    "text": " And the content written in your script.js."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1025.0,
+    "end": 1027.0,
+    "text": " Which you are going to include in your HTML."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1027.0,
+    "end": 1029.0,
+    "text": " That JavaScript is to be run in the browser."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1029.0,
+    "end": 1031.0,
+    "text": " So it is in the browser."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1031.0,
+    "end": 1033.0,
+    "text": " Node.js is the same."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1033.0,
+    "end": 1035.0,
+    "text": " You can change the styles with JavaScript."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1035.0,
+    "end": 1037.0,
+    "text": " Like I can write something like this."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1037.0,
+    "end": 1039.0,
+    "text": " I can say document."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1039.0,
+    "end": 1041.0,
+    "text": " And I can write title is equal to."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1041.0,
+    "end": 1043.0,
+    "text": " And I can write here."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1043.0,
+    "end": 1045.0,
+    "text": " Hey I am good."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1045.0,
+    "end": 1047.0,
+    "text": " I wrote this."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1047.0,
+    "end": 1049.0,
+    "text": " Hey I am good."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1049.0,
+    "end": 1051.0,
+    "text": " And if I show you the title of this document."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1051.0,
+    "end": 1053.0,
+    "text": " If I reload it."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1053.0,
+    "end": 1055.0,
+    "text": " And after reloading it."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1055.0,
+    "end": 1057.0,
+    "text": " I guess I have written this."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1057.0,
+    "end": 1059.0,
+    "text": " I have written this."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1059.0,
+    "end": 1061.0,
+    "text": " And I have written this."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1061.0,
+    "end": 1063.0,
+    "text": " I guess I have closed the server."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1063.0,
+    "end": 1065.0,
+    "text": " If I run this index.js again."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1065.0,
+    "end": 1067.0,
+    "text": " And if I click on ok."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1067.0,
+    "end": 1069.0,
+    "text": " And if I cancel it."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1069.0,
+    "end": 1071.0,
+    "text": " Then I have written Hey I am good."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1071.0,
+    "end": 1073.0,
+    "text": " So document.title is equal to."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1073.0,
+    "end": 1075.0,
+    "text": " You can change the title."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1075.0,
+    "end": 1077.0,
+    "text": " You can change the styles."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1077.0,
+    "end": 1083.0,
+    "text": " You can say document.body.style.backgroundcolor is equal to."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1083.0,
+    "end": 1087.0,
+    "text": " So you will get these CSS property counterparts in JavaScript."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1087.0,
+    "end": 1089.0,
+    "text": " Like you can put background image."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1089.0,
+    "end": 1091.0,
+    "text": " You can change the background color."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1091.0,
+    "end": 1093.0,
+    "text": " If I do something like this."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1093.0,
+    "end": 1095.0,
+    "text": " Then the background color will be red."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1095.0,
+    "end": 1097.0,
+    "text": " I will run all of this."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1097.0,
+    "end": 1099.0,
+    "text": " I will reload it."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1099.0,
+    "end": 1101.0,
+    "text": " And you can see the background color is red."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1101.0,
+    "end": 1103.0,
+    "text": " And it adds inline CSS."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1103.0,
+    "end": 1105.0,
+    "text": " I will show you."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1105.0,
+    "end": 1107.0,
+    "text": " This code adds inline CSS."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1107.0,
+    "end": 1109.0,
+    "text": " You can use it to add in any element."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1109.0,
+    "end": 1111.0,
+    "text": " We will see this later."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1111.0,
+    "end": 1113.0,
+    "text": " But I was just telling you about the possibilities of JavaScript."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1113.0,
+    "end": 1115.0,
+    "text": " What all JavaScript can do."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1115.0,
+    "end": 1117.0,
+    "text": " We have set up Node.js."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1117.0,
+    "end": 1119.0,
+    "text": " We have set up NPM."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1119.0,
+    "end": 1121.0,
+    "text": " By default."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1121.0,
+    "end": 1123.0,
+    "text": " If you write NPM here."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1123.0,
+    "end": 1125.0,
+    "text": " And you will enter it."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1125.0,
+    "end": 1127.0,
+    "text": " Then NPM will be installed."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1127.0,
+    "end": 1129.0,
+    "text": " You will get to see all this."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1129.0,
+    "end": 1131.0,
+    "text": " You write NPM-version."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1131.0,
+    "end": 1133.0,
+    "text": " And when you write NPM-version."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1133.0,
+    "end": 1135.0,
+    "text": " You will see the NPM version."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1135.0,
+    "end": 1137.0,
+    "text": " This NPM is Node Package Manager."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1137.0,
+    "end": 1139.0,
+    "text": " Which helps you install packages in Node.js."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1139.0,
+    "end": 1141.0,
+    "text": " If someone else has written a package."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1141.0,
+    "end": 1143.0,
+    "text": " Or has written a code."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1143.0,
+    "end": 1145.0,
+    "text": " You can use it."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1145.0,
+    "end": 1147.0,
+    "text": " In your Node.js."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1147.0,
+    "end": 1149.0,
+    "text": " In your JavaScript."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1149.0,
+    "end": 1151.0,
+    "text": " And it is a very amazing thing."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1151.0,
+    "end": 1153.0,
+    "text": " Because we will use a lot of things as a package."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1153.0,
+    "end": 1155.0,
+    "text": " When we will make websites."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1155.0,
+    "end": 1157.0,
+    "text": " We will install packages."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1157.0,
+    "end": 1159.0,
+    "text": " We will not write every code again and again."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1159.0,
+    "end": 1161.0,
+    "text": " We will solve our problem at hand."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1161.0,
+    "end": 1163.0,
+    "text": " I hope you are enjoying."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1163.0,
+    "end": 1165.0,
+    "text": " Tell me in the comment section."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1165.0,
+    "end": 1167.0,
+    "text": " How is this course going on so far."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1167.0,
+    "end": 1169.0,
+    "text": " And one more request."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1169.0,
+    "end": 1171.0,
+    "text": " You go to this playlist."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1171.0,
+    "end": 1173.0,
+    "text": " In the playlist of Sigma Web Development Course."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1173.0,
+    "end": 1175.0,
+    "text": " How is this course going on so far."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1175.0,
+    "end": 1177.0,
+    "text": " This course is free."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1177.0,
+    "end": 1179.0,
+    "text": " And that's why very few people are watching this course."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1179.0,
+    "end": 1181.0,
+    "text": " Very few people are watching this course."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1181.0,
+    "end": 1183.0,
+    "text": " The energy I am putting in this."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1183.0,
+    "end": 1185.0,
+    "text": " And the expectations I have."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1185.0,
+    "end": 1187.0,
+    "text": " Very few people are watching this."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1187.0,
+    "end": 1189.0,
+    "text": " I am trying to create the best course out there."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1189.0,
+    "end": 1191.0,
+    "text": " So I want you to go to the first video."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1191.0,
+    "end": 1193.0,
+    "text": " And tell me the truth."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1193.0,
+    "end": 1195.0,
+    "text": " So I hope you are enjoying."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1195.0,
+    "end": 1197.0,
+    "text": " Thank you so much for watching this video."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1197.0,
+    "end": 1199.0,
+    "text": " And I will see you next time."
+  },
+  {
+    "number": "54",
+    "title": "Introduction to JavaScript & Installing Node.js",
+    "start": 1203.0,
+    "end": 1223.0,
+    "text": " Outro Music."
+  }
+]
