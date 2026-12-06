@@ -1,0 +1,9 @@
+To answer your question about the integer data type in JavaScript, we need to look at video 55 of the JavaScript Variables, Data Types & Objects series.
+
+From what we saw in video 55, it seems that JavaScript doesn't have a built-in integer data type like some other programming languages. Instead, numbers are a data type in JavaScript, and numbers can be either integers or floating-point numbers.
+
+We also saw that JavaScript objects are a user-defined data type, and we'll be exploring them in more detail later in the course.
+
+To clarify, JavaScript's numbers are not integers in the classical sense, but rather a floating-point representation of integer values. This is different from some other programming languages, like Java or C++, which do have an integer data type.
+
+So, to summarize, JavaScript doesn't have a separate integer data type, but rather uses numbers as a data type that can represent both integers and floating-point numbers.
